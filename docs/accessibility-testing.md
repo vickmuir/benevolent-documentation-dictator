@@ -7,7 +7,7 @@ what has been tested, what has not, and the checklist to repeat for every change
 ## Pages in scope
 
 `index.html`, `monster-in-data-center.html`, `festival-of-validation.html`,
-`star-trek-lost-repository.html`, `about.html`, and the standalone player
+`star-trek-lost-repository.html`, `star-trek-missing-pipelines.html`, `about.html`, and the standalone player
 `funny/video/index.html`.
 
 ## Results to date

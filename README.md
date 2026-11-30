@@ -46,6 +46,15 @@ A Star Trek & Red Dwarf inspired sci-fi pilot exploring an abandoned Federation 
 - **The Curator** — Ancient Artificial Intelligence (*"Access is required for preservation."*).
 - **Talkie Toaster** — Appliance (*"Would anyone like some toast?"*).
 
+### 5. 🔎 [Star Trek: The Adventure of the Missing Pipelines](star-trek-missing-pipelines.html) (Holodeck Mystery Episode)
+A Sherlock Holmes holodeck program on the USS Clarity. Captain Bob investigates a pipeline outage that everyone has reported and nobody has tried to run.
+- **Captain Bob** — Consulting detective (*"Someone forgot to try."*).
+- **Lieutenant SzeVick** — Operations Officer & governance reviewer (*"Nobody owned verification."*).
+- **Admiral Gu** — Reports that productivity remains satisfactory (*"Productivity remains satisfactory despite the ongoing pipeline situation."*).
+- **Admiral Al G'Tiem** — Recognizes the risk, approves it anyway (*"We do not believe it need be a blocker."*).
+- **The Toaster** — Dr. Watson, credentials disputed (*beep*).
+- **The Computer** — Holodeck voice and author of the supplemental finding (*"Investigation: not found."*).
+
 ---
 
 ## ✍️ About the Author
@@ -82,7 +91,7 @@ https://vickmuir.github.io/benevolent-documentation-dictator/
 - Captions and transcript for the trailer video
 - Docs for contributors: [accessibility charter](docs/accessibility-charter.md), [testing checklist and results](docs/accessibility-testing.md), [new story template](docs/new-story-template.md)
 - Open Graph and Twitter Card meta tags for social sharing thumbnails across all pages
-- Global navigation bar and footer navigation linking the four dramas
+- Global navigation bar and footer navigation linking the five productions
 - Embedded trailer video on the C-Drama page
 
 ---
@@ -94,6 +103,7 @@ https://vickmuir.github.io/benevolent-documentation-dictator/
 ├── monster-in-data-center.html      # Makjang K-Drama story & screenplay page
 ├── festival-of-validation.html      # Bobbywood Musical story & screenplay page
 ├── star-trek-lost-repository.html   # Star Trek Sci-Fi Pilot screenplay page
+├── star-trek-missing-pipelines.html # Star Trek Holodeck Mystery episode screenplay page
 ├── about.html                       # About the creator, BDD philosophy, productions & Accessibility Charter
 ├── assets/
 │   ├── css/                         # bdd-design-system.css, bdd-accessibility.css, bdd-responsive.css
@@ -109,7 +119,7 @@ https://vickmuir.github.io/benevolent-documentation-dictator/
 │   ├── Lady Yun, Divine Documentation Guardian.png
 │   ├── Six Portraits of a Mystic Joseon Future.png
 │   ├── MasterBob.png, LadyYun.png, LordGu.png, MarquisLing.png
-│   ├── Lt.Daxara.png, LtSzeVick.png, MemorialCollage.png, USS Clarity_*.png
+│   ├── Lt.Daxara.png, LtSzeVick.png, MemorialCollage.png, USS Clarity_*.png, Sherlock*.png
 │   └── video/                       # C-Drama trailer (.mp4), captions (.vtt), player page & preview GIF
 ├── .nojekyll                        # Disables Jekyll processing for pure static serving
 └── README.md

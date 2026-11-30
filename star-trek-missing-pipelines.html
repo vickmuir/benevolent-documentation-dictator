@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Trek: The Adventure of the Missing Pipelines | Holodeck Mystery</title>
+    <!-- Open Graph / Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vickmuir.github.io/benevolent-documentation-dictator/star-trek-missing-pipelines.html">
+    <meta property="og:title" content="Star Trek: The Adventure of the Missing Pipelines">
+    <meta property="og:description" content="A holodeck mystery on Baker Street. The pipelines were never broken. Nobody owned verification.">
+    <meta property="og:image" content="https://vickmuir.github.io/benevolent-documentation-dictator/funny/SherlockBobinLondon.png">
+    <meta property="og:image:alt" content="Captain Bob and the Toaster in matching deerstalker caps on a foggy Victorian street outside 221B">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Star Trek: The Adventure of the Missing Pipelines">
+    <meta name="twitter:description" content="A holodeck mystery on Baker Street. The pipelines were never broken. Nobody owned verification.">
+    <meta name="twitter:image" content="https://vickmuir.github.io/benevolent-documentation-dictator/funny/SherlockBobinLondon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Playfair+Display:wght@600;700;800&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bdd-design-system.css">
+    <link rel="stylesheet" href="assets/css/bdd-accessibility.css">
+    <link rel="stylesheet" href="assets/css/bdd-responsive.css">
+    <style>
+        :root {
+            --fleet-gold: #c59b27;
+            --fleet-navy: #0b1a3a;
+            --fleet-blue: #4589ff;
+            --fleet-red: #ba1b1b;
+            --fog: #ece8df;
+            --paper: #fbf9f4;
+            --ink: #262626;
+            --ink-soft: #4a4538;
+            --brick: #7a1f2b;
+            --brass-text: #7a5600;
+            --card-shadow: 0 4px 14px rgba(0,0,0,0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--fog);
+            background-image: radial-gradient(#d3cdbf 1px, transparent 1px);
+            background-size: 24px 24px;
+            color: var(--ink);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            background-color: var(--paper);
+            padding: 56px 64px;
+            box-shadow: 0 6px 30px rgba(0,0,0,0.12);
+            border-top: 8px solid var(--brick);
+            border-bottom: 4px solid var(--fleet-gold);
+            position: relative;
+        }
+
+        /* Header / Meta */
+        .post-header {
+            margin-bottom: 36px;
+            border-bottom: 2px solid #ddd6c6;
+            padding-bottom: 28px;
+            text-align: center;
+        }
+
+        .category-tag {
+            display: inline-block;
+            background: var(--brick);
+            color: #ffffff;
+            font-size: 0.8125rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 6px 14px;
+            border-radius: 3px;
+            margin-bottom: 16px;
+        }
+
+        .stardate-title {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 1.1rem;
+            color: var(--brass-text);
+            letter-spacing: 4px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.3rem;
+            font-weight: 800;
+            line-height: 1.25;
+            color: var(--fleet-navy);
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--ink-soft);
+            font-style: italic;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .post-meta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.875rem;
+            color: #4b4636;
+            background-color: #f2eee4;
+            padding: 12px 20px;
+            border-radius: 4px;
+            border: 1px dashed #c9c0aa;
+        }
+
+        .post-meta span strong {
+            color: var(--fleet-navy);
+        }
+
+        /* Typography */
+        h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-top: 42px;
+            margin-bottom: 20px;
+            color: var(--fleet-navy);
+            padding-left: 14px;
+            border-left: 5px solid var(--brick);
+        }
+
+        p {
+            margin-bottom: 16px;
+            font-size: 1.025rem;
+            color: var(--ink);
+        }
+
+        .section-intro {
+            font-style: italic;
+            color: var(--ink-soft);
+        }
+
+        /* Figures */
+        .zoom-wrap {
+            position: relative;
+            display: block;
+            cursor: pointer;
+            margin: 4px 0 24px;
+            border-radius: 8px;
+            width: 100%;
+        }
+
+        .zoom-wrap:focus-visible {
+            outline: 3px solid var(--fleet-gold);
+            outline-offset: 4px;
+        }
+
+        .teaser-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            border: 2px solid var(--fleet-gold);
+            background: #000;
+            box-shadow: 0 8px 24px rgba(11, 26, 58, 0.25);
+        }
+
+        .char-zoom-hint {
+            position: absolute;
+            bottom: 10px;
+            right: 12px;
+            background: rgba(11, 26, 58, 0.88);
+            color: #ffffff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 3px 9px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .zoom-wrap:hover .char-zoom-hint {
+            background: var(--fleet-red);
+            border-color: var(--fleet-gold);
+        }
+
+        /* Screenplay Dialogue Blocks (shared markup: see docs/design-system.md) */
+        .script-box {
+            background-color: #0f172a;
+            color: #f4f7fb;
+            border-radius: 6px;
+            padding: 24px 28px;
+            margin: 0 0 16px;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.92rem;
+            border-left: 4px solid var(--fleet-gold);
+            box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+        }
+
+        .script-speaker {
+            font-weight: 600;
+            display: block;
+            margin-top: 14px;
+            font-size: 0.95rem;
+        }
+
+        .script-speaker.bob { color: #78a9ff; }
+        .script-speaker.gu { color: #ff7eb6; }
+        .script-speaker.algtiem { color: #f1c21b; }
+        .script-speaker.szevick { color: #be95ff; }
+        .script-speaker.toaster { color: #ff832b; }
+        .script-speaker.computer { color: #3ddbd9; }
+
+        .script-line {
+            color: #ffffff;
+            padding-left: 16px;
+            border-left: 2px solid #334155;
+            margin: 4px 0 8px 4px;
+            font-family: 'IBM Plex Sans', sans-serif;
+            font-size: 0.965rem;
+            line-height: 1.5;
+        }
+
+        .script-line.beep {
+            font-style: italic;
+            color: #ffd9b8;
+        }
+
+        .script-box > :first-child,
+        .script-box > dl:first-child > dt:first-child {
+            margin-top: 0;
+        }
+
+        .stage-direction {
+            color: #a7b3c7;
+            font-style: italic;
+            font-size: 0.865rem;
+            margin: 12px 0 8px;
+            padding-left: 16px;
+        }
+
+        .stage-direction.heading-scene {
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #f1c21b;
+        }
+
+        .script-list {
+            list-style: disc;
+            margin: 4px 0 12px;
+            padding-left: 44px;
+            color: #ffffff;
+            font-family: 'IBM Plex Sans', sans-serif;
+            font-size: 0.965rem;
+        }
+
+        .script-list li {
+            margin-bottom: 4px;
+        }
+
+        /* Props: the slide and the signs are real text, framed like objects on stage */
+        .prop {
+            margin: 12px 16px 12px 16px;
+            padding: 14px 18px;
+            border-radius: 4px;
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            color: #ffffff;
+        }
+
+        .prop-slide {
+            background: #14305f;
+            border: 2px solid #78a9ff;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .prop-sign {
+            background: #2b1d10;
+            border: 3px double #d9a441;
+            text-align: center;
+            font-weight: 700;
+            color: #f3d9a0;
+        }
+
+        .prop-sign span {
+            display: block;
+        }
+
+        .prop-sign .sign-small {
+            margin-top: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #ffd9b8;
+        }
+
+        /* Cast cards (reused from the pilot page) */
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+            gap: 24px;
+            margin: 28px 0;
+        }
+
+        .character-card {
+            background-color: #ffffff;
+            border: 1px solid #e1e5ee;
+            border-top: 4px solid var(--fleet-gold);
+            border-radius: 6px;
+            padding: 24px;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .character-card.card-blue { border-top-color: #0f62fe; }
+        .character-card.card-purple { border-top-color: #8a3ffc; }
+        .character-card.card-red { border-top-color: var(--fleet-red); }
+
+        .char-img-container {
+            text-align: center;
+            margin-bottom: 16px;
+            position: relative;
+        }
+
+        .char-img-wrap {
+            display: inline-block;
+            position: relative;
+            cursor: pointer;
+            border-radius: 6px;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .char-img-wrap:focus-visible {
+            outline: 3px solid var(--fleet-gold);
+            outline-offset: 4px;
+        }
+
+        .char-img {
+            width: 100%;
+            height: 240px;
+            object-fit: contain;
+            border-radius: 6px;
+            background: radial-gradient(circle, #f4f6fb 0%, #dfe6f3 100%);
+            padding: 6px;
+            border: 1px solid #c5cde0;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .char-english-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--fleet-navy);
+            line-height: 1.3;
+            overflow-wrap: anywhere;
+        }
+
+        .char-role-badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 3px 8px;
+            border-radius: 2px;
+            margin-top: 6px;
+        }
+
+        .badge-blue { background: #edf5ff; color: #0043ce; }
+        .badge-purple { background: #f6f2ff; color: #6929c4; }
+        .badge-red { background: #fff1f1; color: #ba1b1b; }
+
+        .char-quote {
+            font-style: italic;
+            background: #f2eee4;
+            border-left: 3px solid var(--fleet-gold);
+            padding: 10px 14px;
+            margin: 12px 0;
+            font-size: 0.925rem;
+            color: var(--ink-soft);
+            border-radius: 0 4px 4px 0;
+        }
+
+        .char-note {
+            font-size: 0.9rem;
+            color: #393939;
+            margin-bottom: 0;
+        }
+
+        .also-appearing {
+            background: #f2eee4;
+            border-left: 4px solid var(--brick);
+            border-radius: 0 6px 6px 0;
+            padding: 16px 22px 4px;
+        }
+
+        .also-appearing ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        .closing-line {
+            font-style: italic;
+            color: var(--ink-soft);
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 32px 20px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+            .script-box {
+                padding: 20px 16px;
+            }
+        }
+    </style>
+</head>
+<body data-bdd-theme="trek">
+<a class="bdd-skip-link" href="#main-content">Skip to main content</a>
+
+<header class="bdd-site-header">
+    <nav class="bdd-nav" aria-label="Site">
+        <a class="bdd-nav__brand" href="about.html"><span aria-hidden="true">🎬</span> BDD Drama Universe<span class="bdd-sr-only"> – about the project</span></a>
+        <button type="button" class="bdd-nav__toggle" aria-expanded="false" aria-controls="bdd-nav-list"><span class="bdd-nav__toggle-bars" aria-hidden="true"></span>Menu</button>
+        <ul class="bdd-nav__list" id="bdd-nav-list">
+            <li><a class="bdd-nav__link bdd-nav__link--cdrama" href="index.html"><span class="bdd-nav__icon" aria-hidden="true">🇨🇳</span> Imperial C-Drama</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--kdrama" href="monster-in-data-center.html"><span class="bdd-nav__icon" aria-hidden="true">🇰🇷</span> Makjang K-Drama</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--bobbywood" href="festival-of-validation.html"><span class="bdd-nav__icon" aria-hidden="true">🦚</span> Bobbywood Musical</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-lost-repository.html"><span class="bdd-nav__icon" aria-hidden="true">🖖</span> Star Trek Pilot</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-missing-pipelines.html" aria-current="page"><span class="bdd-nav__icon" aria-hidden="true">🔎</span> Star Trek Holodeck</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+<main id="main-content" tabindex="-1">
+
+    <header class="post-header">
+        <span class="category-tag">🔎 Holodeck Archive · Mystery Episode</span>
+        <div class="stardate-title">HOLODECK PROGRAM 221B</div>
+        <h1>Star Trek: The Adventure of the Missing Pipelines</h1>
+        <p class="subtitle">Elementary, my dear Watson. Someone forgot to try.</p>
+
+        <div class="post-meta">
+            <span><strong>Screenplay &amp; Concept:</strong> <a href="about.html">Viktoria Muirhead ✍️</a></span>
+            <span><strong>Vessel:</strong> USS Clarity, Holodeck Two</span>
+            <span><strong>Genre:</strong> Star Trek / Sherlock Holmes Technical Satire</span>
+            <span><strong>Status:</strong> Episode Screenplay</span>
+        </div>
+    </header>
+
+    <section aria-labelledby="opening-title">
+        <h2 id="opening-title">Holodeck Program 221B</h2>
+
+        <button type="button" class="zoom-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Captain Bob and the Toaster on Baker Street" data-viewer-desc="Holodeck Program 221B. London. 1897."><img src="funny/SherlockBobinLondon.png"
+                 alt="On a foggy, gaslit Baker Street, Captain Bob, a robot with a blue helmet, glowing headphones and a smiling white face, wears a plaid deerstalker cap, a brown tweed coat and a Starfleet insignia. Beside him the Toaster wears a matching cap and plaid scarf, its screen showing a smile. A door marked 221B stands behind them."
+                 class="teaser-image">
+            <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+
+        <div class="script-box" role="group" aria-label="Screenplay excerpt: Holodeck Program 221B">
+            <p class="stage-direction heading-scene"><span class="bdd-sr-only">Scene: </span>HOLODECK PROGRAM 221B. LONDON. 1897.</p>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[A dense fog curls along Baker Street. Captain Bob stands beside a coal fire wearing a long Victorian coat and deerstalker cap. The Toaster wears a matching cap and scarf.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker computer">COMPUTER</dt>
+                <dd class="script-line">Historical records do not identify a toaster as an associate of Sherlock Holmes.</dd>
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Indignant beep.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Watson, I believe the computer is questioning your credentials.</dd>
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Offended beep.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Noted. Continue program.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section aria-labelledby="report-title">
+        <h2 id="report-title">The Report</h2>
+
+        <div class="script-box" role="group" aria-label="Screenplay excerpt: The Report">
+            <p class="stage-direction heading-scene"><span class="bdd-sr-only">Scene: </span>STARFLEET HEADQUARTERS. EARLIER THAT MORNING.</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker gu">ADMIRAL GU</dt>
+                <dd class="script-line">I am pleased to report that productivity remains satisfactory despite the ongoing pipeline situation.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Polite applause.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker algtiem">ADMIRAL AL G'TIEM</dt>
+                <dd class="script-line">We recognize there may be some risk associated with the pipeline outage, but we do not believe it need be a blocker.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[More applause. A slide appears.]</p>
+            <p class="prop prop-slide"><span class="bdd-sr-only">Slide: </span>MISSION STATUS: SATISFACTORY</p>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Captain Bob raises a hand.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Has anyone attempted to run the pipelines?</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Silence. Someone coughs. The meeting continues.]</p>
+        </div>
+    </section>
+
+    <section aria-labelledby="contradiction-title">
+        <h2 id="contradiction-title">A Curious Contradiction</h2>
+
+        <button type="button" class="zoom-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Captain Bob reviews the evidence" data-viewer-desc="Back on Baker Street, Bob reviews the evidence."><img src="funny/SherlockBobInvestigates.png"
+                 alt="In a book-lined study beside a glowing coal fire, Captain Bob in a deerstalker cap studies an open ledger through a magnifying glass. A column of green check marks runs down the page. The Toaster, in a matching cap and plaid scarf, watches with a smiling screen."
+                 class="teaser-image">
+            <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+
+        <div class="script-box" role="group" aria-label="Screenplay excerpt: A Curious Contradiction">
+            <p class="stage-direction heading-scene"><span class="bdd-sr-only">Scene: </span>BAKER STREET.</p>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Back on Baker Street, Bob reviews the evidence. The reports indicate:]</p>
+            <ul class="script-list">
+                <li>Pipelines unavailable.</li>
+                <li>Work blocked.</li>
+                <li>Deadlines unchanged.</li>
+                <li>Productivity satisfactory.</li>
+            </ul>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Bob studies the list.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Curious, Watson.</dd>
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Agreeing beep.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Bob opens another file. It shows:]</p>
+            <ul class="script-list">
+                <li>Recent commits.</li>
+                <li>New pull requests.</li>
+                <li>Fresh content.</li>
+                <li>Evidence of activity.</li>
+            </ul>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Yet throughout Starfleet, everyone speaks as though progress has become impossible.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">How interesting.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section aria-labelledby="szevick-title">
+        <h2 id="szevick-title">Lieutenant SzeVick Investigates</h2>
+
+        <div class="script-box" role="group" aria-label="Screenplay excerpt: Lieutenant SzeVick Investigates">
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The door opens. Lieutenant SzeVick enters carrying an enormous binder.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">Captain, I've completed the governance review.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">And?</dd>
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">The incident has ownership.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Excellent.</dd>
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">The platform has ownership.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Also excellent.</dd>
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">The communications have ownership.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Remarkably thorough.</dd>
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">The status reports have ownership.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Outstanding.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[A pause.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">And the investigation?</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[SzeVick opens the binder. Every page is blank. Bob leans forward. The Toaster leans forward. Several pages flutter dramatically in the fireplace draft. All of them are blank.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">I'm afraid that department is currently experiencing an ownership gap.</dd>
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Long, disapproving beep.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section aria-labelledby="experiment-title">
+        <h2 id="experiment-title">The Experiment</h2>
+
+        <button type="button" class="zoom-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Captain Bob pulls the first lever" data-viewer-desc="A build starts."><img src="funny/SherlockBobinBoilerRoom.png"
+                 alt="In a copper-piped steam boiler room, Captain Bob in a deerstalker cap reaches out to pull a brass lever on a vast machine. On the wall behind him, a screen shows a grid of green check marks. The Toaster, in a plaid scarf, looks on with wide, startled eyes."
+                 class="teaser-image">
+            <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+
+        <div class="script-box" role="group" aria-label="Screenplay excerpt: The Experiment">
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Bob arrives at a vast brass machine. A sign hangs from it:]</p>
+            <p class="prop prop-sign"><span class="bdd-sr-only">Sign: </span><span>PIPELINE CONTROL APPARATUS</span></p>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Beneath it is a second sign:]</p>
+            <p class="prop prop-sign"><span class="bdd-sr-only">Sign: </span><span>DO NOT OPERATE</span><span class="sign-small">AWAIT OFFICIAL RESOLUTION</span></p>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Bob examines the machinery. No visible damage. No warning lights. No evidence of failed operation. Only reports that operation was impossible.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Interesting.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[He pulls the first lever. A build starts.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Alarmed beep.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Bob consults his notebook. Then he pulls a second lever. Another build starts.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Increasingly alarmed beep.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Bob adjusts his hat. Then he pulls a third lever. A third build starts. Machinery throughout Victorian London roars to life. Steam whistles sound in the distance. Several pigeons take flight.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Questioning beep.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Watson, I believe we have discovered the problem.</dd>
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Questioning beep.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Someone forgot to try.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section aria-labelledby="gathering-title">
+        <h2 id="gathering-title">The Gathering</h2>
+
+        <div class="script-box" role="group" aria-label="Screenplay excerpt: The Gathering">
+            <p class="stage-direction heading-scene"><span class="bdd-sr-only">Scene: </span>BAKER STREET. THAT EVENING.</p>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The admirals assemble.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker gu">ADMIRAL GU</dt>
+                <dd class="script-line">Captain Bob, have you solved the mystery?</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Indeed.</dd>
+                <dt class="script-speaker gu">ADMIRAL GU</dt>
+                <dd class="script-line">Was it a software defect?</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">No.</dd>
+                <dt class="script-speaker algtiem">ADMIRAL AL G'TIEM</dt>
+                <dd class="script-line">A security restriction?</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">No.</dd>
+                <dt class="script-speaker gu">ADMIRAL GU</dt>
+                <dd class="script-line">An infrastructure outage?</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">No.</dd>
+                <dt class="script-speaker algtiem">ADMIRAL AL G'TIEM</dt>
+                <dd class="script-line">Then perhaps the situation was more complex than initially understood?</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Bob places three successful build reports on the table. Silence.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Apparently not.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The Toaster emits what can only be described as a professionally judgmental beep. Bob gestures toward SzeVick.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Lieutenant.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[SzeVick rises.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">The machinery was functional.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[She places her blank binder on the table.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">The organization possessed ownership of the incident.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Another binder.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">Ownership of the platform.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Another.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">Ownership of communications.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Another.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">Ownership of reporting.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[She taps the blank binder.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">Nobody owned verification.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The room becomes very quiet. The Toaster nods solemnly.]</p>
+        </div>
+    </section>
+
+    <section aria-labelledby="epilogue-title">
+        <h2 id="epilogue-title">Epilogue</h2>
+
+        <div class="script-box" role="group" aria-label="Screenplay excerpt: Epilogue">
+            <p class="stage-direction heading-scene"><span class="bdd-sr-only">Scene: </span>USS CLARITY. HOLODECK TWO.</p>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The Holodeck simulation fades.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">So the pipelines weren't really the mystery.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">No.</dd>
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">The mystery was why nobody knew.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Precisely.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The Toaster beeps approvingly.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                <dd class="script-line">Computer, save program.</dd>
+                <dt class="script-speaker computer">COMPUTER</dt>
+                <dd class="script-line">Program saved as The Adventure of the Missing Pipelines.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[A pause.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker computer">COMPUTER</dt>
+                <dd class="script-line">Supplemental finding: every incident possessed a status.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">And the investigation?</dd>
+                <dt class="script-speaker computer">COMPUTER</dt>
+                <dd class="script-line">Not found.</dd>
+            </dl>
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Another pause.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker computer">COMPUTER</dt>
+                <dd class="script-line">Warning: Similar incidents predicted within the next release cycle.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Of course they are.</dd>
+                <dt class="script-speaker toaster">TOASTER</dt>
+                <dd class="script-line beep"><span class="bdd-sr-only">Sound: </span>Resigned beep.</dd>
+            </dl>
+        </div>
+
+        <p class="closing-line">The stars streak past the viewscreen of the USS Clarity as the Holodeck doors open and the crew departs, leaving behind only the solved mystery and several apparently unnecessary but highly successful build reports. <span aria-hidden="true">🚀🔎🍞</span></p>
+    </section>
+
+    <section aria-labelledby="cast-title">
+        <h2 id="cast-title">The Cast of Program 221B</h2>
+        <p>The USS Clarity crew return from the pilot, this time in Victorian costume.</p>
+
+        <div class="character-grid">
+            <div class="character-card card-blue">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Captain Robert &quot;Bob&quot;" data-viewer-desc="&quot;Someone forgot to try.&quot;"><img src="funny/CaptRobert.png" alt="Captain Bob, a friendly robot with a blue helmet, glowing headphones and a smiling white face, in a navy Starfleet uniform" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <h3 class="char-english-title bdd-h-flat">Captain Robert "Bob"</h3>
+                <span class="char-role-badge badge-blue">Consulting Detective</span>
+                <div class="char-quote">"Someone forgot to try."</div>
+                <p class="char-note">Tests the one thing nobody tested: whether the pipelines actually run.</p>
+            </div>
+
+            <div class="character-card card-purple">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Lieutenant SzeVick" data-viewer-desc="&quot;Nobody owned verification.&quot;"><img src="funny/LtSzeVick.png" alt="Lieutenant SzeVick, a smiling woman with auburn hair and glasses, in a purple-trimmed uniform with purple crystal earrings" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <h3 class="char-english-title bdd-h-flat">Lieutenant SzeVick</h3>
+                <span class="char-role-badge badge-purple">Operations &amp; Governance</span>
+                <div class="char-quote">"Nobody owned verification."</div>
+                <p class="char-note">Delivers a governance review in which every item is owned except the one that mattered.</p>
+            </div>
+
+            <div class="character-card card-red">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Admiral Gu" data-viewer-desc="&quot;Productivity remains satisfactory.&quot;"><img src="funny/AdmiralGu.png" alt="Admiral Gu, a dark-haired woman in a braided updo with a chain ear cuff and a knowing half-smile, in a navy uniform with red trim" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <h3 class="char-english-title bdd-h-flat">Admiral Gu</h3>
+                <span class="char-role-badge badge-red">Director of Exploration Communications</span>
+                <div class="char-quote">"Productivity remains satisfactory despite the ongoing pipeline situation."</div>
+                <p class="char-note">Reports the status. Does not check the status.</p>
+            </div>
+
+            <div class="character-card card-red">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Admiral Al G&#x27;Tiem" data-viewer-desc="&quot;We do not believe it need be a blocker.&quot;"><img src="funny/AdmiralAlG'Tiem.jpeg" alt="Admiral Al G'Tiem, a distinguished man with wavy dark hair and a thoughtful expression, hand on chin, in a navy uniform with red trim" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <h3 class="char-english-title bdd-h-flat">Admiral Al G'Tiem</h3>
+                <span class="char-role-badge badge-red">Fleet Admiral · Approvals</span>
+                <div class="char-quote">"We do not believe it need be a blocker."</div>
+                <p class="char-note">Recognizes the risk. Approves it anyway.</p>
+            </div>
+        </div>
+
+        <div class="also-appearing">
+            <h3 class="bdd-h-flat" style="font-size: 1.1rem; margin-bottom: 8px;">Also appearing</h3>
+            <ul>
+                <li><strong>The Toaster</strong> as Dr. Watson, whose credentials are in dispute. Communicates entirely in beeps, all of them accurate.</li>
+                <li><strong>The Computer</strong> as the voice of the holodeck, and the only one on board who files a supplemental finding.</li>
+            </ul>
+        </div>
+    </section>
+
+</main>
+
+<footer class="bdd-footer">
+    <p><em>Star Trek: The Adventure of the Missing Pipelines</em> is a holodeck episode in the Storage Information Development chronicles. Every incident has an owner, a status, and a communications plan. The investigation is still being located.</p>
+    <p>Written by <a href="about.html">Viktoria Muirhead</a> · All Rights Reserved across the Known Systems of the Federation.</p>
+    <nav class="bdd-footer__nav" aria-label="Footer">
+        <ul class="bdd-footer__list">
+                <li><a href="index.html">The Rise of the Benevolent Documentation Dictator</a></li>
+                <li><a href="monster-in-data-center.html">Master Bob and the Monster in the Data Center</a></li>
+                <li><a href="festival-of-validation.html">Master Bob and the Festival of Validation</a></li>
+                <li><a href="star-trek-lost-repository.html">Star Trek: Master Bob and the Lost Repository</a></li>
+                <li><a href="star-trek-missing-pipelines.html" aria-current="page">Star Trek: The Adventure of the Missing Pipelines</a></li>
+                <li><a href="about.html#accessibility-charter">Accessibility Charter</a></li>
+        </ul>
+    </nav>
+</footer>
+</div>
+
+<script src="assets/js/bdd-accessibility.js" defer></script>
+<script src="assets/js/bdd-components.js" defer></script>
+</body>
+</html>

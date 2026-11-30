@@ -27,6 +27,7 @@ Set on `<body>`:
 | `monster-in-data-center.html` | `kdrama` |
 | `festival-of-validation.html` | `bobbywood` |
 | `star-trek-lost-repository.html` | `trek` |
+| `star-trek-missing-pipelines.html` | `trek` |
 | `about.html` | `bdd` |
 
 A theme changes the nav, footer, dialog, and focus accent colors. It does not change layout.
@@ -82,8 +83,8 @@ palette color fails on white, darken it for text use only (for example `#946c00`
 
 The current page link has `aria-current="page"`. The menu button has `aria-expanded` and
 `aria-controls`. Escape closes the menu and returns focus to the button.
-The brand link ("BDD Drama Universe") goes to `about.html`, and the list holds the four stories.
-The footer navigation lists the four stories (the C-Drama link is titled "The Rise of the
+The brand link ("BDD Drama Universe") goes to `about.html`, and the list holds the five stories.
+The footer navigation lists the five stories (the C-Drama link is titled "The Rise of the
 Benevolent Documentation Dictator") and the Accessibility Charter (`about.html#accessibility-charter`).
 There is no separate Home or About item: the author's name in the byline and the footer credit
 links to `about.html`. The brand link carries `aria-current="page"` on `about.html`.
@@ -99,7 +100,7 @@ links to `about.html`. The brand link carries `aria-current="page"` on `about.ht
 ### Footer
 
 `<footer class="bdd-footer">` with a credit line (the author's name links to `about.html`) and a
-`<nav aria-label="Footer">` listing the four stories and the Accessibility Charter. The footer
+`<nav aria-label="Footer">` listing the five stories and the Accessibility Charter. The footer
 is identical on every page apart from the story credit and `aria-current`.
 
 ### Image viewer
