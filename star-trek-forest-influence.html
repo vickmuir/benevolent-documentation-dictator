@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Trek: The Forest of Measurable Influence | Away Mission</title>
+    <!-- Open Graph / Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vickmuir.github.io/benevolent-documentation-dictator/star-trek-forest-influence.html">
+    <meta property="og:title" content="Star Trek: The Forest of Measurable Influence">
+    <meta property="og:description" content="A priority directive to demonstrate measurable influence leads the USS Clarity away team into a vast forest where Starfleet is measuring lumber.">
+    <meta property="og:image" content="https://vickmuir.github.io/benevolent-documentation-dictator/funny/Documentation%20Forest%20Investigation.png">
+    <meta property="og:image:alt" content="Captain Bob and Commander Meridian Vale compare conflicting tree inventories while Lieutenant SzeVick and Lt. Cmdr. Yun inspect roots marked Ownership Unknown.">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Star Trek: The Forest of Measurable Influence">
+    <meta name="twitter:description" content="A priority directive to demonstrate measurable influence leads the USS Clarity away team into a vast forest where Starfleet is measuring lumber.">
+    <meta name="twitter:image" content="https://vickmuir.github.io/benevolent-documentation-dictator/funny/Documentation%20Forest%20Investigation.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bdd-design-system.css">
+    <link rel="stylesheet" href="assets/css/bdd-accessibility.css">
+    <link rel="stylesheet" href="assets/css/bdd-responsive.css">
+    <style>
+        :root {
+            --cds-interactive-01: #0f62fe;
+            --cds-interactive-02: #8a3ffc;
+            --cds-ui-02: #ffffff;
+            --cds-text-01: #161616;
+            --cds-text-02: #525252;
+            --fleet-gold: #c59b27;
+            --fleet-gold-text: #7a5600;
+            --fleet-navy: #0b1a3a;
+            --fleet-blue: #4589ff;
+            --fleet-red: #ba1b1b;
+            --forest-green: #0f623e;
+            --forest-dark: #07291a;
+            --forest-tint: #eaf6ef;
+            --console-bg: #0a1224;
+            --card-shadow: 0 4px 14px rgba(0,0,0,0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #e9ecf3;
+            background-image: radial-gradient(#cfd5e3 1px, transparent 1px);
+            background-size: 24px 24px;
+            color: var(--cds-text-01);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            background-color: var(--cds-ui-02);
+            padding: 56px 64px;
+            box-shadow: 0 6px 30px rgba(0,0,0,0.12);
+            border-top: 8px solid var(--forest-green);
+            border-bottom: 4px solid var(--fleet-gold);
+            position: relative;
+        }
+
+        /* Header / Meta */
+        .post-header {
+            margin-bottom: 36px;
+            border-bottom: 2px solid #e1e5ee;
+            padding-bottom: 28px;
+            text-align: center;
+        }
+
+        .category-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #0f623e 0%, #0043ce 100%);
+            color: #ffffff;
+            font-size: 0.8125rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 6px 14px;
+            border-radius: 3px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 6px rgba(15, 98, 62, 0.3);
+        }
+
+        .stardate-title {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 1.1rem;
+            color: var(--fleet-gold-text);
+            letter-spacing: 4px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 2.1rem;
+            font-weight: 800;
+            line-height: 1.3;
+            color: var(--fleet-navy);
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #3d4a6b;
+            font-style: italic;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .post-meta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.875rem;
+            color: var(--cds-text-02);
+            background-color: #f4f6fb;
+            padding: 12px 20px;
+            border-radius: 4px;
+            border: 1px dashed #c5cde0;
+        }
+
+        .post-meta span strong {
+            color: var(--fleet-navy);
+        }
+
+        /* Typography */
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-top: 42px;
+            margin-bottom: 20px;
+            color: var(--fleet-navy);
+            padding-left: 14px;
+            border-left: 5px solid var(--forest-green);
+            letter-spacing: -0.3px;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--fleet-navy);
+            margin-top: 28px;
+            margin-bottom: 14px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            font-size: 1.025rem;
+            color: #262626;
+        }
+
+        /* Captain's Log */
+        .captains-log {
+            background-color: var(--console-bg);
+            color: #f4f7fb;
+            border-radius: 6px;
+            border-left: 4px solid var(--fleet-gold);
+            padding: 28px 32px;
+            margin: 24px 0;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+        }
+
+        .captains-log h2 {
+            color: #78a9ff;
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1.25rem;
+            border-left: none;
+            padding-left: 0;
+            margin: 0 0 4px 0;
+            letter-spacing: 1px;
+        }
+
+        .log-stardate {
+            font-family: 'IBM Plex Mono', monospace;
+            color: var(--fleet-gold);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #263556;
+        }
+
+        .captains-log p {
+            color: #e6ecf7;
+            font-size: 1rem;
+            margin-bottom: 14px;
+        }
+
+        .captains-log .log-pivot {
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border-top: 1px dashed #263556;
+            border-bottom: 1px dashed #263556;
+            padding: 12px 0;
+            margin: 18px 0;
+        }
+
+        .captains-log .log-close {
+            color: var(--fleet-gold);
+            font-weight: 600;
+            margin-bottom: 0;
+        }
+
+        /* Act List */
+        .act-list {
+            list-style: none;
+            padding: 0;
+            margin: 24px 0;
+        }
+
+        .act-list > li {
+            margin-bottom: 40px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid #e1e5ee;
+        }
+
+        .act-list > li:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .act-label {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1.2rem;
+            color: var(--forest-green);
+            margin-top: 0;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Screenplay Dialogue Blocks */
+        .script-box {
+            background-color: #0f172a;
+            color: #f4f7fb;
+            border-radius: 6px;
+            padding: 24px 28px;
+            margin: 18px 0;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.92rem;
+            border-left: 4px solid var(--fleet-gold);
+            box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+        }
+
+        .script-speaker {
+            font-weight: 600;
+            display: block;
+            margin-top: 14px;
+            font-size: 0.95rem;
+            font-family: 'IBM Plex Mono', monospace;
+        }
+
+        .script-speaker:first-child {
+            margin-top: 0;
+        }
+
+        .script-speaker.bob { color: #78a9ff; }
+        .script-speaker.vale { color: #3ddbd9; }
+        .script-speaker.yun { color: #ee9bd5; }
+        .script-speaker.szevick { color: #be95ff; }
+        .script-speaker.git { color: #82cfff; }
+        .script-speaker.daxara { color: #f1c21b; }
+        .script-speaker.gu { color: #ff7eb6; }
+        .script-speaker.algtiem { color: #78d3ff; }
+        .script-speaker.analytics { color: #6ee7b7; }
+        .script-speaker.toaster { color: #ff832b; }
+
+        .script-line {
+            color: #ffffff;
+            padding-left: 16px;
+            border-left: 2px solid #334155;
+            margin: 4px 0 8px 4px;
+            font-family: 'IBM Plex Sans', sans-serif;
+            font-size: 0.965rem;
+            line-height: 1.5;
+        }
+
+        .stage-direction {
+            color: #94a3b8;
+            font-style: italic;
+            font-size: 0.865rem;
+            margin: 8px 0;
+            padding-left: 16px;
+        }
+
+        /* Starfleet Receipt & Register Slips */
+        .receipt-card {
+            background: #faf8f2;
+            border: 2px dashed #b8afa0;
+            border-radius: 6px;
+            padding: 20px 24px;
+            margin: 20px 0;
+            font-family: 'IBM Plex Mono', monospace;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+            max-width: 540px;
+        }
+
+        .receipt-header {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #615a4c;
+            border-bottom: 1px dashed #b8afa0;
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .receipt-content {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #1a1917;
+            line-height: 1.6;
+        }
+
+        .receipt-footer {
+            font-size: 0.75rem;
+            color: #736b5c;
+            border-top: 1px dashed #b8afa0;
+            padding-top: 8px;
+            margin-top: 12px;
+            font-style: italic;
+        }
+
+        /* Callout Quotes & Bullet lists */
+        .inventory-box {
+            background: #f0f7f3;
+            border: 1px solid #b7dfcb;
+            border-left: 4px solid var(--forest-green);
+            border-radius: 4px;
+            padding: 16px 20px;
+            margin: 18px 0;
+        }
+
+        .inventory-box ul, .plaques-list {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+
+        .inventory-box li, .plaques-list li {
+            margin-bottom: 8px;
+            color: #1b382b;
+        }
+
+        .plaque-card {
+            background: #f4f6fb;
+            border: 1px solid #c5cde0;
+            border-left: 4px solid #0043ce;
+            border-radius: 4px;
+            padding: 16px 20px;
+            margin: 14px 0;
+            font-family: 'IBM Plex Sans', sans-serif;
+        }
+
+        .plaque-title {
+            font-weight: 700;
+            color: var(--fleet-navy);
+            margin-bottom: 6px;
+        }
+
+        .plaque-status {
+            font-family: 'IBM Plex Mono', monospace;
+            color: #0f623e;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Image Teasers and Viewer */
+        .zoom-wrap {
+            position: relative;
+            display: block;
+            cursor: pointer;
+            margin: 20px 0;
+            border-radius: 8px;
+            border: none;
+            background: none;
+            padding: 0;
+            width: 100%;
+            text-align: left;
+        }
+
+        .teaser-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            border: 2px solid var(--fleet-gold);
+            background: #000;
+            box-shadow: 0 8px 24px rgba(15, 98, 62, 0.2);
+        }
+
+        .char-zoom-hint {
+            position: absolute;
+            bottom: 12px;
+            right: 14px;
+            background: rgba(11, 26, 58, 0.88);
+            color: #ffffff;
+            font-size: 0.775rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            opacity: 0.9;
+            transition: all 0.2s ease;
+        }
+
+        .zoom-wrap:hover .char-zoom-hint,
+        .zoom-wrap:focus-visible .char-zoom-hint {
+            opacity: 1;
+            transform: scale(1.05);
+            background: var(--fleet-red);
+            border-color: var(--fleet-gold);
+            box-shadow: 0 2px 8px rgba(186, 27, 27, 0.4);
+        }
+
+        /* Bridge Crew Cards Grid */
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+            gap: 20px;
+            margin: 28px 0;
+        }
+
+        .character-card {
+            background-color: #ffffff;
+            border: 1px solid #e1e5ee;
+            border-top: 4px solid var(--forest-green);
+            border-radius: 6px;
+            padding: 20px;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .character-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(15, 98, 62, 0.2);
+        }
+
+        .character-card.card-blue { border-top-color: var(--cds-interactive-01); background: linear-gradient(180deg, #f7faff 0%, #ffffff 100%); }
+        .character-card.card-purple { border-top-color: var(--cds-interactive-02); background: linear-gradient(180deg, #faf5ff 0%, #ffffff 100%); }
+        .character-card.card-gold { border-top-color: var(--fleet-gold); background: linear-gradient(180deg, #fffcf4 0%, #ffffff 100%); }
+        .character-card.card-green { border-top-color: var(--forest-green); background: linear-gradient(180deg, #f2f9f5 0%, #ffffff 100%); }
+
+        .char-img-container {
+            text-align: center;
+            margin-bottom: 14px;
+        }
+
+        .char-img-wrap {
+            display: inline-block;
+            position: relative;
+            cursor: pointer;
+            border-radius: 6px;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .char-img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            border-radius: 6px;
+            background: radial-gradient(circle, #f4f6fb 0%, #dfe6f3 100%);
+            padding: 6px;
+            border: 1px solid #c5cde0;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .char-header {
+            margin-bottom: 10px;
+        }
+
+        .char-english-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--fleet-navy);
+            line-height: 1.3;
+        }
+
+        .char-role-badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 3px 8px;
+            border-radius: 2px;
+            margin-top: 6px;
+        }
+
+        .badge-blue { background: #edf5ff; color: #0043ce; }
+        .badge-purple { background: #f6f2ff; color: #6929c4; }
+        .badge-gold { background: #fdf3d8; color: #8e6200; }
+        .badge-green { background: #defbe6; color: #044317; }
+
+        .char-quote {
+            font-style: italic;
+            background: #f4f6fb;
+            border-left: 3px solid var(--fleet-gold);
+            padding: 8px 12px;
+            margin: 10px 0;
+            font-size: 0.88rem;
+            color: #3d4a6b;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .char-traits {
+            font-size: 0.875rem;
+            padding-left: 18px;
+            color: #393939;
+            margin-bottom: 10px;
+        }
+
+        .char-traits li {
+            margin-bottom: 4px;
+        }
+
+        .char-classification {
+            margin-top: auto;
+            padding-top: 10px;
+            border-top: 1px dashed #d0d7de;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.75px;
+            text-transform: uppercase;
+            color: #57606a;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .char-classification::before {
+            content: "■";
+            font-size: 0.65rem;
+            color: var(--forest-green);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 32px 20px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            .script-box {
+                padding: 16px 18px;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body data-bdd-theme="trek">
+<a class="bdd-skip-link" href="#main-content">Skip to main content</a>
+
+<header class="bdd-site-header">
+    <nav class="bdd-nav" aria-label="Site">
+        <a class="bdd-nav__brand" href="about.html"><span aria-hidden="true">🎬</span> BDD Drama Universe<span class="bdd-sr-only"> – about the project</span></a>
+        <button type="button" class="bdd-nav__toggle" aria-expanded="false" aria-controls="bdd-nav-list"><span class="bdd-nav__toggle-bars" aria-hidden="true"></span>Menu</button>
+        <ul class="bdd-nav__list" id="bdd-nav-list">
+            <li><a class="bdd-nav__link bdd-nav__link--cdrama" href="index.html"><span class="bdd-nav__icon" aria-hidden="true">🇨🇳</span> Imperial C-Drama</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--kdrama" href="monster-in-data-center.html"><span class="bdd-nav__icon" aria-hidden="true">🇰🇷</span> Makjang K-Drama</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--bobbywood" href="festival-of-validation.html"><span class="bdd-nav__icon" aria-hidden="true">🦚</span> Bobbywood Musical</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-lost-repository.html"><span class="bdd-nav__icon" aria-hidden="true">🖖</span> Star Trek Pilot</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-missing-pipelines.html"><span class="bdd-nav__icon" aria-hidden="true">🔎</span> Star Trek Holodeck</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-forest-influence.html" aria-current="page"><span class="bdd-nav__icon" aria-hidden="true">🌲</span> Star Trek Forest</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+<main id="main-content" tabindex="-1">
+
+    <header class="post-header">
+        <span class="category-tag">🌲 Away Mission · Planetary Survey</span>
+        <div class="stardate-title">STARDATE 88124.7</div>
+        <h1>Star Trek: The Forest of Measurable Influence</h1>
+        <p class="subtitle">A Priority Directive to Locate Measurable Influence Across the Starfleet Arboreal Grid</p>
+
+        <div class="post-meta">
+            <span><strong>Screenplay &amp; Concept:</strong> <a href="about.html">Viktoria Muirhead ✍️</a></span>
+            <span><strong>Vessel:</strong> USS Clarity</span>
+            <span><strong>Genre:</strong> Star Trek Technical Satire</span>
+            <span><strong>Status:</strong> Away Mission Screenplay</span>
+        </div>
+    </header>
+
+    <section aria-labelledby="directive-title">
+        <h2 id="directive-title">Priority Directive &amp; Captain's Log</h2>
+
+        <div class="captains-log" role="region" aria-label="Captain's Log: Stardate 88124.7">
+            <div class="log-stardate">Captain's Log, Stardate 88124.7</div>
+            <p>Starfleet Command has issued a priority directive.</p>
+            <p>All officers are reminded that advancement requires the demonstration of measurable influence.</p>
+            <p>No definition was provided.<br>
+            No metrics were attached.<br>
+            No examples were offered.</p>
+            <div class="log-pivot">
+                As captain, I believe the assignment sounds straightforward.<br>
+                We shall simply locate measurable influence.
+            </div>
+            <p class="log-close">&mdash; Captain Robert &ldquo;Bob&rdquo;, Commanding Officer, USS Clarity</p>
+        </div>
+
+        <div class="script-box" role="group" aria-label="Screenplay excerpt: Inquiries to Starfleet Analytics">
+            <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: The USS Clarity Bridge. Sensor consoles hum as the crew reviews the incoming Starfleet Command priority transmission.]</p>
+            <dl class="script-dialogue">
+                <dt class="script-speaker szevick">LT. CMDR. SZEVICK</dt>
+                <dd class="script-line">Requesting clarification on the operational definition of measurable influence.</dd>
+                <dt class="script-speaker analytics">STARFLEET ANALYTICS</dt>
+                <dd class="script-line">"Teams are encouraged to identify measurable influence opportunities appropriate to their role."</dd>
+                <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                <dd class="script-line">Requesting the underlying evaluation criteria and baselines.</dd>
+                <dt class="script-speaker analytics">STARFLEET ANALYTICS</dt>
+                <dd class="script-line">"Best practice guidance is under development."</dd>
+                <dt class="script-speaker git">CHIEF ENGINEER GIT</dt>
+                <dd class="script-line">I attempted to locate the source repository for the policy. The repository was archived three years earlier.</dd>
+                <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                <dd class="script-line">Excellent. Set course for the coordinates. We shall simply find it ourselves.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section aria-labelledby="survey-imagery-title">
+        <h2 id="survey-imagery-title">Away Mission Visual Survey</h2>
+
+        <button type="button" class="zoom-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                data-viewer-title="Documentation Jungle: Scope and Starfleet"
+                data-viewer-desc="Captain Bob and Lieutenant SzeVick in the Forest of Measurable Influence, assessing trees laden with documentation deliverables.">
+            <img src="funny/Documentation%20Jungle_%20Scope%20and%20Starfleet.png"
+                 alt="Captain Bob in blue uniform and glowing headphones holds a PADD asking 'How many trees make a forest formidable?' while Lieutenant SzeVick in purple uniform thoughtfully considers 'Depends. Are these all in scope?'. Behind them, giant redwood trees are covered in wooden signs for Requirements, Training Docs, Org Charts, Hazardous Change Notifications, API Change Logs, and Migration Guidance."
+                 class="teaser-image">
+            <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span>
+        </button>
+
+        <button type="button" class="zoom-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                data-viewer-title="Documentation Forest Investigation: Inventory and Root Ownership"
+                data-viewer-desc="Split panel: Top, Captain Bob and Commander Meridian Vale compare conflicting tree inventories. Bottom, Lieutenant SzeVick and Lt. Cmdr. Yun inspect root ownership alongside the Toaster.">
+            <img src="funny/Documentation%20Forest%20Investigation.png"
+                 alt="Split panel image in a dense document-covered forest. Top panel: Captain Bob holds a PADD reading '1,248 TREES' beside Commander Meridian Vale holding a holographic display showing conflicting counts of 1,248, 943, and 1,612. Bottom panel: Lieutenant SzeVick inspects roots marked 'OWNERSHIP UNKNOWN' while Lieutenant Commander Yun watches the Starfleet Toaster print a receipt reading 'INCIDENTS: 0 / VALUE: 0'."
+                 class="teaser-image">
+            <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span>
+        </button>
+    </section>
+
+    <section aria-labelledby="acts-title">
+        <h2 id="acts-title">The Away Mission: Acts I &ndash; XI &amp; Epilogue</h2>
+
+        <nav class="bdd-episode-nav" aria-labelledby="bdd-episode-nav-label">
+            <p class="bdd-episode-nav__label" id="bdd-episode-nav-label">Jump to an Act</p>
+            <ol class="bdd-episode-nav__list" role="list">
+                <li><a href="#act-1">Act I: The Mission Begins</a></li>
+                <li><a href="#act-2">Act II: The Forest</a></li>
+                <li><a href="#act-3">Act III: Inventory</a></li>
+                <li><a href="#act-4">Act IV: The Customer Problem</a></li>
+                <li><a href="#act-5">Act V: The Roots</a></li>
+                <li><a href="#act-6">Act VI: Institutional Memory</a></li>
+                <li><a href="#act-7">Act VII: Conflicting Authorities</a></li>
+                <li><a href="#act-8">Act VIII: Evidence of Success</a></li>
+                <li><a href="#act-9">Act IX: Measuring Prevention</a></li>
+                <li><a href="#act-10">Act X: The Announcement</a></li>
+                <li><a href="#act-11">Act XI: Final Report</a></li>
+                <li><a href="#epilogue">Epilogue &amp; Supplemental Log</a></li>
+            </ol>
+        </nav>
+
+        <ol class="act-list">
+            <li id="act-1">
+                <h3 class="act-label">Act I &middot; The Mission Begins</h3>
+                <p>The USS Clarity arrives in orbit over an unremarkable Class-M world. Long-range scans reveal a vast woodland covering most of the northern hemisphere. The planetary survey identifies the region as: <strong>The Forest of Measurable Influence</strong>.</p>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act I">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: The Transporter Room. The away team materialization pads glow amber as the crew assembles. Captain Bob studies the mission briefing on his PADD.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">Excellent. A forest. Influence. Measurement. What could possibly be ambiguous?</dd>
+                        <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                        <dd class="script-line">Interesting. The data disagrees.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">[Sighs] The mission has not yet started.</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="act-2">
+                <h3 class="act-label">Act II &middot; The Forest</h3>
+                <p>The away team materializes beneath towering trees. At first glance, the forest appears ordinary. Then they notice the bark. Every tree is covered in documents &mdash; thousands of them.</p>
+                <div class="inventory-box">
+                    <p><strong>Artifacts identified across tree trunks:</strong></p>
+                    <ul>
+                        <li>Documentation Deliverables (Requirements, Training Docs, Newsletters, Review Artifacts)</li>
+                        <li>Org Charts &amp; Team Hierarchies</li>
+                        <li>Hazardous Change Notifications</li>
+                        <li>API Change Logs &amp; Schema Diffs</li>
+                        <li>Migration Guidance (Release Notes, Knowledge Base, User Guides, FAQs)</li>
+                    </ul>
+                    <p><strong>Smaller saplings bear signs reading:</strong></p>
+                    <ul>
+                        <li><em>&ldquo;One more quick update.&rdquo;</em></li>
+                        <li><em>&ldquo;Minor documentation change.&rdquo;</em></li>
+                        <li><em>&ldquo;Five-minute task.&rdquo;</em></li>
+                        <li><em>&ldquo;Quick review.&rdquo;</em></li>
+                        <li><em>&ldquo;One more document... just one more...&rdquo;</em></li>
+                    </ul>
+                </div>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act II">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: Under the canopy of giant redwood-like documentation trees. Chief Engineer Git stares straight upward.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker git">CHIEF ENGINEER GIT</dt>
+                        <dd class="script-line">There are enough documents here to recreate three civilizations.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">How many trees make a forest formidable?</dd>
+                        <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                        <dd class="script-line">Depends. Are these all in scope?</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="act-3">
+                <h3 class="act-label">Act III &middot; Inventory</h3>
+                <p>Captain Bob immediately begins the survey. The mission objective is measurable influence. The forest contains trees. Trees can be counted. This seems promising.</p>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act III">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: Captain Bob opens his PADD and begins tapping through the grove.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">Tree one.</dd>
+                    </dl>
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Later.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">Tree forty-seven.</dd>
+                    </dl>
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Much later. The PADD screen glows brightly: 1,248 TREES.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">Tree one thousand two hundred forty-eight. Progress.</dd>
+                        <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                        <dd class="script-line">[Clears throat after three hours of data crunching] Interesting.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">[Freezes] What's wrong?</dd>
+                        <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                        <dd class="script-line">Your count is 1,248.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">Correct.</dd>
+                        <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                        <dd class="script-line">The forest inventory says 943.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">Then the inventory is wrong.</dd>
+                        <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                        <dd class="script-line">Another inventory says 1,612.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">How can that be?</dd>
+                    </dl>
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Meridian projects a glowing blue holographic chart showing 1,248 vs 943 vs 1,612 ?]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                        <dd class="script-line">Starfleet's Department of Arboreal Reporting recognizes Training Trees as official trees but excludes Migration Trees. The Department of Strategic Learning recognizes Migration Trees but excludes Review Artifact Trees. The Office of Forestry Excellence counts rootless shrubs as trees if they generate quarterly reports.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">How does Starfleet define a tree?</dd>
+                        <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                        <dd class="script-line">There are seven definitions.</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="act-4">
+                <h3 class="act-label">Act IV &middot; The Customer Problem</h3>
+                <p>Lieutenant Commander Yun kneels beside a Migration Guidance tree. Its roots intertwine with a cluster of API Change Log trees. Across the clearing stands a grove of Training Documents. Yun studies the intricate connections.</p>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act IV">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: A tangled clearing where API logs merge into migration guides. Yun touches the mossy bark.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker yun">LT. CMDR. YUN</dt>
+                        <dd class="script-line">What will the customer believe this means?</dd>
+                    </dl>
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Nobody answers. The question was not part of the measurement framework.]</p>
+                </div>
+            </li>
+
+            <li id="act-5">
+                <h3 class="act-label">Act V &middot; The Roots</h3>
+                <p>While everyone debates inventory methodology, Lieutenant SzeVick notices something strange: the roots. Every tree is connected. Migration Guidance roots feed directly into API Change Logs. Training Documents connect to Hazardous Change Notifications. Requirements connect to Documentation Deliverables. Review Artifacts connect to nearly everything.</p>
+                <p>SzeVick begins tracing ownership markers. Every few meters she finds a metal plate: <code>OWNER ASSIGNED</code>, <code>OWNER VERIFIED</code>, <code>OWNER UPDATED</code>, <code>OWNER REASSIGNED</code>. This seems encouraging&hellip; until she follows the chains to their conclusion.</p>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act V">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: Deep among bioluminescent root networks. SzeVick brushes away forest debris to reveal weathered metal plates.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                        <dd class="script-line">Every root system eventually terminates at a single marker.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">What does the marker read?</dd>
+                        <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                        <dd class="script-line">&ldquo;OWNERSHIP UNKNOWN.&rdquo; I have found hundreds of them.</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="act-6">
+                <h3 class="act-label">Act VI &middot; Institutional Memory</h3>
+                <p>Lieutenant Commander Daxara Fluffari discovers a hollow tree containing ancient records. Fluffari spends six hours reading, three more hours sorting, and another hour correcting formatting discrepancies. Eventually the Felinari archivist emerges carrying a dusty memorandum.</p>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act VI">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: Outside the hollow trunk. Daxara blows dust from a parchment-thick memorandum.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker daxara">LT. CMDR. DAXARA FLUFFARI</dt>
+                        <dd class="script-line">I found the original charter.</dd>
+                    </dl>
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Everyone gathers around. The document is centuries old, created under the Federation Strategic Arboreal Enablement Program.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker daxara">LT. CMDR. DAXARA FLUFFARI</dt>
+                        <dd class="script-line">Its stated objective was: &ldquo;To preserve and connect organizational knowledge in a manner that enables future success.&rdquo;</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">That sounds important.</dd>
+                        <dt class="script-speaker daxara">LT. CMDR. DAXARA FLUFFARI</dt>
+                        <dd class="script-line">[Flips to the final page] Apparently nobody has read this document in eighty-two years.</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="act-7">
+                <h3 class="act-label">Act VII &middot; Conflicting Authorities</h3>
+                <p>Chief Engineer Git discovers two enormous trees occupying the exact same location. One tree claims to be authoritative. The other tree also claims to be authoritative. Both contain identical information. Both insist the other is obsolete. Neither has been updated in six years.</p>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act VII">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: Twin redwood trunks growing tangled from the same plot of soil. Git inspects their metadata readouts.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker git">CHIEF ENGINEER GIT</dt>
+                        <dd class="script-line">Ah.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">What?</dd>
+                        <dt class="script-speaker git">CHIEF ENGINEER GIT</dt>
+                        <dd class="script-line">One originated in an older archival system.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">And the other?</dd>
+                        <dt class="script-speaker git">CHIEF ENGINEER GIT</dt>
+                        <dd class="script-line">The replacement system.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">Which is authoritative?</dd>
+                        <dt class="script-speaker git">CHIEF ENGINEER GIT</dt>
+                        <dd class="script-line">Depends which document you read.</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="act-8">
+                <h3 class="act-label">Act VIII &middot; Evidence of Success</h3>
+                <p>At the center of the forest stands a clearing. Here the crew discovers hundreds of stone plaques. Each describes an incident that never happened. The crew realizes what they are seeing: this is not a record of failures. It is a record of prevented failures.</p>
+
+                <div class="plaque-card">
+                    <div class="plaque-title">Plaque 1: Migration Guidance</div>
+                    <p>Migration guidance updated. Customer migration completed successfully.</p>
+                    <div class="plaque-status">Potential incident: NOT OBSERVED.</div>
+                </div>
+
+                <div class="plaque-card">
+                    <div class="plaque-title">Plaque 2: Accessibility Review</div>
+                    <p>Accessibility review completed. Barrier corrected before release.</p>
+                    <div class="plaque-status">Potential escalation: NOT OBSERVED.</div>
+                </div>
+
+                <div class="plaque-card">
+                    <div class="plaque-title">Plaque 3: Hazardous Change Notice</div>
+                    <p>Hazardous change communicated appropriately.</p>
+                    <div class="plaque-status">Potential outage: NOT OBSERVED.</div>
+                </div>
+            </li>
+
+            <li id="act-9">
+                <h3 class="act-label">Act IX &middot; Measuring Prevention</h3>
+                <p>The crew presents their findings to the expedition's evaluation unit &mdash; a small Starfleet device known only as <strong>The Toaster</strong>. The Toaster processes evidence and prints evaluation receipts.</p>
+
+                <div class="receipt-card" role="region" aria-label="Evaluation Unit Receipt Slips">
+                    <div class="receipt-header">
+                        <span>STARFLEET EVALUATION UNIT</span>
+                        <span>TOASTER-MK47</span>
+                    </div>
+                    <div class="receipt-content">
+                        EVENT: Customer migration succeeded.<br>
+                        INCIDENTS: 0<br>
+                        VALUE: 0<br><br>
+                        EVENT: Accessibility barrier removed.<br>
+                        ESCALATIONS: 0<br>
+                        VALUE: 0<br><br>
+                        EVENT: Knowledge preserved after restructuring.<br>
+                        SERVICE DISRUPTIONS: 0<br>
+                        VALUE: 0<br><br>
+                        EVENT: Hazardous change successfully communicated.<br>
+                        OUTAGES: 0<br>
+                        VALUE: 0
+                    </div>
+                    <div class="receipt-footer">
+                        METRIC EVALUATION: ZERO QUANTIFIABLE INCIDENT DELTAS DETECTED.
+                    </div>
+                </div>
+
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act IX">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: The clearing. The Toaster ejects a long paper slip onto a tree stump.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker vale">COMMANDER MERIDIAN VALE</dt>
+                        <dd class="script-line">It's functioning exactly as designed.</dd>
+                        <dt class="script-speaker szevick">LT. SZEVICK</dt>
+                        <dd class="script-line">That's the problem.</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="act-10">
+                <h3 class="act-label">Act X &middot; The Announcement</h3>
+                <p>Before the mission concludes, a fleet-wide communiqu&eacute; arrives. Admiral Gu appears on every screen in the sector.</p>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act X">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: A holographic transmission beam descends from orbit. Admiral Gu beams brightly.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker gu">ADMIRAL GU</dt>
+                        <dd class="script-line">Starfleet celebrates the successful discovery of measurable influence by the USS Clarity.</dd>
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">We haven't finished.</dd>
+                        <dt class="script-speaker gu">ADMIRAL GU</dt>
+                        <dd class="script-line">Yes, but the announcement was already scheduled.</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="act-11">
+                <h3 class="act-label">Act XI &middot; Final Report</h3>
+                <p>Back aboard the USS Clarity, the crew submits a comprehensive review. Captain Bob provides the inventories. Meridian reconciles conflicting datasets. Yun documents customer implications. Git traces authority conflicts. Fluffari restores the original purpose. SzeVick maps the root network. The report exceeds 800 pages.</p>
+
+                <div class="receipt-card" role="region" aria-label="Final Evaluation Report Receipt">
+                    <div class="receipt-header">
+                        <span>MISSION SUMMARY RECEIPT</span>
+                        <span>ANALYSIS #88124</span>
+                    </div>
+                    <div class="receipt-content">
+                        TREES COUNTED: 1,248<br>
+                        REPORTS FILED: 47<br>
+                        INCIDENTS PREVENTED: 0<br>
+                        MEASURABLE INFLUENCE: INSUFFICIENT EVIDENCE
+                    </div>
+                    <div class="receipt-footer">
+                        RESULT: UNMEASURABLE.
+                    </div>
+                </div>
+
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Act XI">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: The USS Clarity Bridge. The bridge falls silent as the receipt prints.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+                        <dd class="script-line">Did we not just spend two weeks proving the forest works?</dd>
+                    </dl>
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The Toaster processes the statement. Another receipt emerges with a soft whir.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker toaster">THE TOASTER</dt>
+                        <dd class="script-line">FOREST HEALTH: NOT IN SCOPE.</dd>
+                    </dl>
+                </div>
+            </li>
+
+            <li id="epilogue">
+                <h3 class="act-label">Epilogue &middot; Supplemental Log</h3>
+                <p>Weeks later, the final review reaches Admiral Al G'Tiem. The admiral studies the findings:</p>
+                <div class="inventory-box">
+                    <ul>
+                        <li>The root systems are essential.</li>
+                        <li>The ownership chains are broken.</li>
+                        <li>The original purpose has been forgotten.</li>
+                        <li>The prevention mechanisms protect the forest from catastrophe.</li>
+                        <li>The risks are real. The consequences are significant.</li>
+                    </ul>
+                </div>
+                <div class="script-box" role="group" aria-label="Screenplay excerpt: Executive Decision">
+                    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Scene: Starfleet Command Headquarters. Admiral Al G'Tiem nods thoughtfully, then signs the 800-page dossier.]</p>
+                    <dl class="script-dialogue">
+                        <dt class="script-speaker algtiem">ADMIRAL AL G'TIEM</dt>
+                        <dd class="script-line">We acknowledge that the forest may benefit from additional root ownership. However, we do not believe this needs to be a blocker to the next reporting cycle.</dd>
+                    </dl>
+                </div>
+                <p>As the USS Clarity departs orbit, Captain Bob gazes at the forest below. For a moment the thousands of trees blur together &mdash; the roots, the connections, the dependencies, the purpose, the whole forest, not just the individual trees.</p>
+
+                <div class="receipt-card" role="region" aria-label="Final Toaster Receipt">
+                    <div class="receipt-header">
+                        <span>FINAL TELEMETRY</span>
+                        <span>USS CLARITY</span>
+                    </div>
+                    <div class="receipt-content">
+                        ROOTS DETECTED: EXTENSIVE<br>
+                        PURPOSE RECOVERED: YES<br>
+                        FOREST HEALTH: EXCELLENT<br>
+                        LUMBER PRODUCED: 0
+                    </div>
+                    <div class="receipt-footer">
+                        FILED UNDER: EVIDENCE IGNORED.
+                    </div>
+                </div>
+
+                <div class="captains-log" role="region" aria-label="Captain's Log, Supplemental">
+                    <div class="log-stardate">Captain's Log, Supplemental</div>
+                    <p class="log-mission">
+                        &ldquo;We successfully located the Forest of Measurable Influence.<br><br>
+                        The influence was everywhere.<br><br>
+                        Unfortunately, Starfleet appears to be measuring lumber.&rdquo;
+                    </p>
+                    <p class="log-close">&mdash; Captain Robert &ldquo;Bob&rdquo;, USS Clarity</p>
+                </div>
+            </li>
+        </ol>
+    </section>
+
+    <section aria-labelledby="crew-title">
+        <h2 id="crew-title">Away Team &amp; Mission Personnel</h2>
+
+        <div class="character-grid">
+            <article class="character-card card-blue">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                            data-viewer-title="Captain Robert 'Bob'"
+                            data-viewer-desc="Commanding Officer of the USS Clarity, leading the away mission to quantify the unquantifiable.">
+                        <img src="funny/CaptRobert.png" alt="Captain Bob in Starfleet uniform with glowing blue ear cuffs and calm expression." class="char-img">
+                        <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge</span>
+                    </button>
+                </div>
+                <header class="char-header">
+                    <h3 class="char-english-title">Captain Robert &ldquo;Bob&rdquo;</h3>
+                    <span class="char-role-badge badge-blue">Commanding Officer</span>
+                </header>
+                <blockquote class="char-quote">&ldquo;We shall simply locate measurable influence.&rdquo;</blockquote>
+                <ul class="char-traits">
+                    <li>Believes that trees can be counted until seven definitions arrive.</li>
+                    <li>Files inconvenient receipts under Evidence Ignored.</li>
+                </ul>
+                <div class="char-classification">Department of Command · USS Clarity</div>
+            </article>
+
+            <article class="character-card card-blue">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                            data-viewer-title="Commander Dr. Meridian Vale"
+                            data-viewer-desc="Chief Science Officer of the USS Clarity, analyzing conflicting tree counts.">
+                        <img src="funny/DrVale.jpeg" alt="Commander Dr. Meridian Vale in Starfleet blue uniform holding analytical tricorder." class="char-img">
+                        <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge</span>
+                    </button>
+                </div>
+                <header class="char-header">
+                    <h3 class="char-english-title">Cmdr. Dr. Meridian Vale</h3>
+                    <span class="char-role-badge badge-blue">Chief Science Officer</span>
+                </header>
+                <blockquote class="char-quote">&ldquo;Interesting. The data disagrees.&rdquo;</blockquote>
+                <ul class="char-traits">
+                    <li>Reconciles datasets ranging from 943 to 1,612 trees.</li>
+                    <li>Knows that the evaluation unit is functioning exactly as designed.</li>
+                </ul>
+                <div class="char-classification">Department of Science · USS Clarity</div>
+            </article>
+
+            <article class="character-card card-purple">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                            data-viewer-title="Lieutenant SzeVick"
+                            data-viewer-desc="Operations Officer on the USS Clarity, tracker of root networks and broken ownership chains.">
+                        <img src="funny/LtSzeVick.png" alt="Lieutenant SzeVick with Klingon forehead ridges and purple glasses inspecting root markers." class="char-img">
+                        <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge</span>
+                    </button>
+                </div>
+                <header class="char-header">
+                    <h3 class="char-english-title">Lieutenant SzeVick</h3>
+                    <span class="char-role-badge badge-purple">Operations Officer</span>
+                </header>
+                <blockquote class="char-quote">&ldquo;Depends. Are these all in scope?&rdquo;</blockquote>
+                <ul class="char-traits">
+                    <li>Traced hundreds of ownership chains to &ldquo;OWNERSHIP UNKNOWN.&rdquo;</li>
+                    <li>Recognizes that measuring zero prevented incidents is a flawed design.</li>
+                </ul>
+                <div class="char-classification">Department of Operations · USS Clarity</div>
+            </article>
+
+            <article class="character-card card-purple">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                            data-viewer-title="Lieutenant Commander Yun"
+                            data-viewer-desc="First Officer and Chief Knowledge Architect of the USS Clarity.">
+                        <img src="funny/LtCmdrYun.png" alt="Lieutenant Commander Yun in purple uniform studying the root intersections." class="char-img">
+                        <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge</span>
+                    </button>
+                </div>
+                <header class="char-header">
+                    <h3 class="char-english-title">Lt. Cmdr. Yun</h3>
+                    <span class="char-role-badge badge-purple">Chief Knowledge Architect</span>
+                </header>
+                <blockquote class="char-quote">&ldquo;What will the customer believe this means?&rdquo;</blockquote>
+                <ul class="char-traits">
+                    <li>Asks the question absent from every Starfleet measurement framework.</li>
+                    <li>Connects Migration Guidance to API Change Logs.</li>
+                </ul>
+                <div class="char-classification">Department of Architecture · USS Clarity</div>
+            </article>
+
+            <article class="character-card card-blue">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                            data-viewer-title="Chief Engineer Git"
+                            data-viewer-desc="Chief Engineer on the USS Clarity, untangling twin authoritative trees.">
+                        <img src="funny/ChiefEngGit.png" alt="Chief Engineer Git in engineering blue inspecting conflicting repository roots." class="char-img">
+                        <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge</span>
+                    </button>
+                </div>
+                <header class="char-header">
+                    <h3 class="char-english-title">Chief Engineer Git</h3>
+                    <span class="char-role-badge badge-blue">Chief Engineer</span>
+                </header>
+                <blockquote class="char-quote">&ldquo;There are enough documents here to recreate three civilizations.&rdquo;</blockquote>
+                <ul class="char-traits">
+                    <li>Identified two authoritative systems from the same root.</li>
+                    <li>Searched for the policy repository and found it archived three years ago.</li>
+                </ul>
+                <div class="char-classification">Department of Engineering · USS Clarity</div>
+            </article>
+
+            <article class="character-card card-gold">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                            data-viewer-title="Lieutenant Commander Daxara Fluffari"
+                            data-viewer-desc="Joined Felinari Archivist on the USS Clarity, unearthing the 82-year-old unread charter.">
+                        <img src="funny/Lt.Daxara.png" alt="Lieutenant Commander Daxara Fluffari holding ancient archival records." class="char-img">
+                        <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge</span>
+                    </button>
+                </div>
+                <header class="char-header">
+                    <h3 class="char-english-title">Lt. Cmdr. Daxara Fluffari</h3>
+                    <span class="char-role-badge badge-gold">Archivist &amp; Historian</span>
+                </header>
+                <blockquote class="char-quote">&ldquo;Apparently nobody has read this document in eighty-two years.&rdquo;</blockquote>
+                <ul class="char-traits">
+                    <li>Spent ten hours reading, sorting, and fixing charter formatting.</li>
+                    <li>Recovered the original purpose of the Federation Arboreal Enablement Program.</li>
+                </ul>
+                <div class="char-classification">Department of Archives · USS Clarity</div>
+            </article>
+
+            <article class="character-card card-green">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                            data-viewer-title="The Evaluation Unit (The Toaster)"
+                            data-viewer-desc="Starfleet's evaluation appliance, measuring incident deltas with unflinching precision.">
+                        <img src="funny/TalkieToaster.png" alt="The Starfleet Toaster, a chrome two-slot toaster with a Starfleet delta emblem, two slices of bread, and a dark display showing glowing blue smiling eyes." class="char-img">
+                        <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge</span>
+                    </button>
+                </div>
+                <header class="char-header">
+                    <h3 class="char-english-title">The Evaluation Unit (&ldquo;The Toaster&rdquo;)</h3>
+                    <span class="char-role-badge badge-green">Measurement Appliance</span>
+                </header>
+                <blockquote class="char-quote">&ldquo;FOREST HEALTH: NOT IN SCOPE.&rdquo;</blockquote>
+                <ul class="char-traits">
+                    <li>Awards zero value to prevented outages and eliminated barriers.</li>
+                    <li>Prints receipts on thermal register slips regardless of stakeholder feelings.</li>
+                </ul>
+                <div class="char-classification">Starfleet Evaluation Unit · Hardware v4</div>
+            </article>
+        </div>
+    </section>
+
+</main>
+
+<footer class="bdd-footer">
+    <p><em>Star Trek: The Forest of Measurable Influence</em> is an away mission chronicle from the Storage Information Development universe. Where thousands of trees protect knowledge, prevent disasters, and confound Starfleet analytics.</p>
+    <p>Written by <a href="about.html">Viktoria Muirhead</a> · All Rights Reserved across the Known Systems of the Federation.</p>
+    <nav class="bdd-footer__nav" aria-label="Footer">
+        <ul class="bdd-footer__list">
+            <li><a href="index.html">The Rise of the Benevolent Documentation Dictator</a></li>
+            <li><a href="monster-in-data-center.html">Master Bob and the Monster in the Data Center</a></li>
+            <li><a href="festival-of-validation.html">Master Bob and the Festival of Validation</a></li>
+            <li><a href="star-trek-lost-repository.html">Star Trek: Master Bob and the Lost Repository</a></li>
+            <li><a href="star-trek-missing-pipelines.html">Star Trek: The Adventure of the Missing Pipelines</a></li>
+            <li><a href="star-trek-forest-influence.html" aria-current="page">Star Trek: The Forest of Measurable Influence</a></li>
+            <li><a href="about.html#accessibility-charter">Accessibility Charter</a></li>
+        </ul>
+    </nav>
+</footer>
+</div>
+
+<script src="assets/js/bdd-accessibility.js" defer></script>
+<script src="assets/js/bdd-components.js" defer></script>
+
+</body>
+</html>

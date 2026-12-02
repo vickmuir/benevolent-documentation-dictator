@@ -55,6 +55,18 @@ A Sherlock Holmes holodeck program on the USS Clarity. Captain Bob investigates 
 - **The Toaster** — Dr. Watson, credentials disputed (*beep*).
 - **The Computer** — Holodeck voice and author of the supplemental finding (*"Investigation: not found."*).
 
+### 6. 🌲 [Star Trek: The Forest of Measurable Influence](star-trek-forest-influence.html) (Away Mission Planetary Survey)
+A planetary survey on the USS Clarity. Starfleet orders the crew to locate measurable influence in a vast documentation woodland, only to discover Starfleet is measuring lumber.
+- **Captain Bob** — Commanding Officer (*"We shall simply locate measurable influence."*).
+- **Commander Meridian Vale** — Chief Science Officer (*"Interesting. The data disagrees."*).
+- **Lieutenant SzeVick** — Operations Officer (*"Depends. Are these all in scope?"*).
+- **Lt. Commander Yun** — Chief Knowledge Architect (*"What will the customer believe this means?"*).
+- **Chief Engineer Git** — Systems Engineer (*"There are enough documents here to recreate three civilizations."*).
+- **Lt. Commander Daxara Fluffari** — Archivist & Historian (*"Apparently nobody has read this document in eighty-two years."*).
+- **The Toaster** — Starfleet Evaluation Unit (*"FOREST HEALTH: NOT IN SCOPE."*).
+- **Admiral Gu** — Scheduled early announcer (*"The announcement was already scheduled."*).
+- **Admiral Al G'Tiem** — Non-blocking approver (*"We do not believe this needs to be a blocker to the next reporting cycle."*).
+
 ---
 
 ## ✍️ About the Author
@@ -91,7 +103,7 @@ https://vickmuir.github.io/benevolent-documentation-dictator/
 - Captions and transcript for the trailer video
 - Docs for contributors: [accessibility charter](docs/accessibility-charter.md), [testing checklist and results](docs/accessibility-testing.md), [new story template](docs/new-story-template.md)
 - Open Graph and Twitter Card meta tags for social sharing thumbnails across all pages
-- Global navigation bar and footer navigation linking the five productions
+- Global navigation bar and footer navigation linking the six productions
 - Embedded trailer video on the C-Drama page
 
 ---
@@ -104,6 +116,7 @@ https://vickmuir.github.io/benevolent-documentation-dictator/
 ├── festival-of-validation.html      # Bobbywood Musical story & screenplay page
 ├── star-trek-lost-repository.html   # Star Trek Sci-Fi Pilot screenplay page
 ├── star-trek-missing-pipelines.html # Star Trek Holodeck Mystery episode screenplay page
+├── star-trek-forest-influence.html  # Star Trek Away Mission screenplay page
 ├── about.html                       # About the creator, BDD philosophy, productions & Accessibility Charter
 ├── assets/
 │   ├── css/                         # bdd-design-system.css, bdd-accessibility.css, bdd-responsive.css
