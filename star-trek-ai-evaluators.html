@@ -1,0 +1,1551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Trek: USS Clarity vs. The AI Evaluators | Courtroom Satire</title>
+    <!-- Open Graph / Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vickmuir.github.io/benevolent-documentation-dictator/star-trek-ai-evaluators.html">
+    <meta property="og:title" content="Star Trek: USS Clarity vs. The AI Evaluators">
+    <meta property="og:description" content="A courtroom satire in the Tribunal of Quantitative Compliance. When an automated evaluation system rejects a successful mission over 7,441 discrepancies, Captain Bob and Lieutenant SzeVick put the evaluators themselves on trial.">
+    <meta property="og:image" content="https://vickmuir.github.io/benevolent-documentation-dictator/funny/Bob_and_Szevick_Tribunal.png">
+    <meta property="og:image:alt" content="Captain Bob and Lieutenant SzeVick seated at the defense table in the glowing blue courtroom of the Tribunal of Quantitative Compliance, facing Chief Justice Metricius and AI Prosecutor Sigma-9 under floating holographic compliance displays.">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Star Trek: USS Clarity vs. The AI Evaluators">
+    <meta name="twitter:description" content="A courtroom satire in the Tribunal of Quantitative Compliance. Detection establishes what may be wrong. Context establishes what it means. Judgment determines what should happen next.">
+    <meta name="twitter:image" content="https://vickmuir.github.io/benevolent-documentation-dictator/funny/Bob_and_Szevick_Tribunal.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bdd-design-system.css">
+    <link rel="stylesheet" href="assets/css/bdd-accessibility.css">
+    <link rel="stylesheet" href="assets/css/bdd-responsive.css">
+    <style>
+        :root {
+            --cds-interactive-01: #0f62fe;
+            --cds-interactive-02: #8a3ffc;
+            --cds-ui-02: #ffffff;
+            --cds-text-01: #161616;
+            --cds-text-02: #525252;
+            --fleet-gold: #c59b27;
+            --fleet-gold-text: #7a5600;
+            --fleet-navy: #0b1a3a;
+            --fleet-blue: #4589ff;
+            --fleet-red: #ba1b1b;
+            --tribunal-purple: #6929c4;
+            --tribunal-bg: #0a1224;
+            --console-bg: #0a1224;
+            --card-shadow: 0 4px 14px rgba(0,0,0,0.08);
+            --monitor-glow: 0 0 20px rgba(15, 98, 254, 0.25);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #e9ecf3;
+            background-image: radial-gradient(#cfd5e3 1px, transparent 1px);
+            background-size: 24px 24px;
+            color: var(--cds-text-01);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            background-color: var(--cds-ui-02);
+            padding: 56px 64px;
+            box-shadow: 0 6px 30px rgba(0,0,0,0.12);
+            border-top: 8px solid var(--tribunal-purple);
+            border-bottom: 4px solid var(--fleet-gold);
+            position: relative;
+        }
+
+        /* Header / Meta */
+        .post-header {
+            margin-bottom: 36px;
+            border-bottom: 2px solid #e1e5ee;
+            padding-bottom: 28px;
+            text-align: center;
+        }
+
+        .category-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #6929c4 0%, #0f62fe 100%);
+            color: #ffffff;
+            font-size: 0.8125rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 6px 14px;
+            border-radius: 3px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 6px rgba(105, 41, 196, 0.3);
+        }
+
+        .stardate-title {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 1.1rem;
+            color: var(--fleet-gold-text);
+            letter-spacing: 4px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 2.1rem;
+            font-weight: 800;
+            line-height: 1.3;
+            color: var(--fleet-navy);
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #3d4a6b;
+            font-style: italic;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .post-meta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.9rem;
+            color: var(--cds-text-02);
+        }
+
+        .post-meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .meta-dot {
+            color: #c1c7cd;
+        }
+
+        /* Hero Image */
+        .hero-figure {
+            margin: 28px 0 36px;
+            text-align: center;
+        }
+
+        .hero-figure .teaser-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 2px solid #3d4a6b;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            display: block;
+        }
+
+        .hero-caption {
+            font-size: 0.9rem;
+            color: var(--cds-text-02);
+            font-style: italic;
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        /* Section Headings */
+        h2 {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--fleet-navy);
+            margin-top: 48px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--tribunal-purple);
+            padding-left: 14px;
+        }
+
+        h3 {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--fleet-navy);
+            margin-top: 28px;
+            margin-bottom: 14px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            font-size: 1.025rem;
+            color: #262626;
+        }
+
+        /* Captain's Log */
+        .captains-log {
+            background-color: var(--console-bg);
+            color: #f4f7fb;
+            border-radius: 6px;
+            border-left: 4px solid var(--fleet-gold);
+            padding: 28px 32px;
+            margin: 24px 0;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+        }
+
+        .captains-log h2 {
+            color: #78a9ff;
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1.25rem;
+            border-left: none;
+            padding-left: 0;
+            margin: 0 0 4px 0;
+            letter-spacing: 1px;
+        }
+
+        .log-stardate {
+            font-family: 'IBM Plex Mono', monospace;
+            color: var(--fleet-gold);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #263556;
+        }
+
+        .captains-log p {
+            color: #e6ecf7;
+            font-size: 1rem;
+            margin-bottom: 14px;
+        }
+
+        .captains-log .log-close {
+            color: var(--fleet-gold);
+            font-weight: 600;
+            margin-bottom: 0;
+        }
+
+        /* Character Cards Grid */
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+            gap: 24px;
+            margin: 28px 0;
+        }
+
+        .character-card {
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 24px;
+            box-shadow: var(--card-shadow);
+            border-top: 4px solid #c5cde0;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .character-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+        }
+
+        .card-blue { border-top-color: var(--fleet-blue); }
+        .card-purple { border-top-color: var(--tribunal-purple); }
+        .card-gold { border-top-color: var(--fleet-gold); }
+        .card-red { border-top-color: var(--fleet-red); }
+
+        .char-img-container {
+            margin-bottom: 16px;
+        }
+
+        .char-img-wrap {
+            position: relative;
+            display: block;
+            border-radius: 6px;
+            overflow: hidden;
+            background: none;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+            width: 100%;
+            text-align: center;
+        }
+
+        .char-img {
+            width: 100%;
+            height: 280px;
+            object-fit: contain;
+            border-radius: 6px;
+            background: radial-gradient(circle, #f4f6fb 0%, #dfe6f3 100%);
+            padding: 6px;
+            border: 1px solid #c5cde0;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .char-zoom-hint {
+            position: absolute;
+            bottom: 10px;
+            right: 12px;
+            background: rgba(11, 26, 58, 0.85);
+            color: #ffffff;
+            font-size: 0.725rem;
+            font-weight: 700;
+            padding: 3px 9px;
+            border-radius: 20px;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            opacity: 0.85;
+            transition: all 0.2s ease;
+        }
+
+        .char-img-wrap:hover .char-zoom-hint {
+            opacity: 1;
+            transform: scale(1.05);
+            background: var(--fleet-red);
+            border-color: var(--fleet-gold);
+        }
+
+        .char-header {
+            margin-bottom: 12px;
+        }
+
+        .char-english-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--fleet-navy);
+            line-height: 1.3;
+        }
+
+        .char-role-badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 3px 8px;
+            border-radius: 2px;
+            margin-top: 6px;
+        }
+
+        .badge-blue { background: #edf5ff; color: #0043ce; }
+        .badge-purple { background: #f6f2ff; color: #6929c4; }
+        .badge-gold { background: #fdf3d8; color: #8e6200; }
+        .badge-red { background: #fff1f1; color: #ba1b1b; }
+
+        .char-quote {
+            font-style: italic;
+            background: #f4f6fb;
+            border-left: 3px solid var(--fleet-gold);
+            padding: 10px 14px;
+            margin: 12px 0;
+            font-size: 0.925rem;
+            color: #3d4a6b;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .char-traits {
+            font-size: 0.9rem;
+            padding-left: 18px;
+            color: #393939;
+            margin-bottom: 12px;
+        }
+
+        .char-traits li {
+            margin-bottom: 6px;
+        }
+
+        .char-classification {
+            margin-top: auto;
+            padding-top: 10px;
+            border-top: 1px dashed #d0d7de;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.75px;
+            text-transform: uppercase;
+            color: #57606a;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .char-classification::before {
+            content: "■";
+            font-size: 0.65rem;
+        }
+
+        .card-blue .char-classification::before { color: #0043ce; }
+        .card-purple .char-classification::before { color: #6929c4; }
+        .card-gold .char-classification::before { color: #8e6200; }
+        .card-red .char-classification::before { color: #ba1b1b; }
+
+        /* Courtroom Antagonist Box */
+        .tribunal-card {
+            background: linear-gradient(135deg, #0a1224 0%, #1c0d2e 100%);
+            color: #ffffff;
+            border: 2px solid var(--tribunal-purple);
+            border-radius: 8px;
+            padding: 28px 32px;
+            margin: 32px 0;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+        }
+
+        .tribunal-card .tribunal-tag {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.85rem;
+            color: #d4bbff;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .tribunal-card h3 {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            color: #d4bbff;
+            font-size: 1.4rem;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+
+        .tribunal-card p {
+            color: #e0e0e0;
+            margin-bottom: 12px;
+        }
+
+        .tribunal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .tribunal-panel {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(212, 187, 255, 0.2);
+            border-radius: 6px;
+            padding: 18px;
+        }
+
+        .tribunal-panel h4 {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            color: #ffffff;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .tribunal-panel .role-desc {
+            font-size: 0.85rem;
+            color: #d4bbff;
+            font-family: 'IBM Plex Mono', monospace;
+            margin-bottom: 10px;
+        }
+
+        .tribunal-panel blockquote {
+            border-left: 3px solid var(--fleet-gold);
+            padding-left: 12px;
+            margin: 10px 0;
+            font-style: italic;
+            color: #d0e2ff;
+            font-size: 0.9rem;
+        }
+
+        /* Act List */
+        .act-list {
+            list-style: none;
+            padding: 0;
+            margin: 24px 0;
+        }
+
+        .act-list > li {
+            margin-bottom: 48px;
+            padding-bottom: 36px;
+            border-bottom: 1px solid #e1e5ee;
+        }
+
+        .act-list > li:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .act-label {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1.35rem;
+            color: var(--tribunal-purple);
+            margin-top: 0;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid #e1e5ee;
+            padding-bottom: 10px;
+        }
+
+        /* Screenplay & Dialogue */
+        .script-box {
+            background-color: #0f172a;
+            color: #f4f7fb;
+            border-radius: 6px;
+            padding: 24px 28px;
+            margin: 20px 0;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.92rem;
+            border-left: 4px solid var(--fleet-gold);
+            box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+        }
+
+        .script-dialogue {
+            margin: 0;
+        }
+
+        .script-speaker {
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-top: 14px;
+            font-family: 'IBM Plex Mono', monospace;
+            letter-spacing: 0.5px;
+            display: block;
+        }
+
+        .script-speaker:first-child {
+            margin-top: 0;
+        }
+
+        .script-speaker.bob { color: #78a9ff; }
+        .script-speaker.szevick { color: #be95ff; }
+        .script-speaker.metricius { color: #f1c21b; }
+        .script-speaker.sigma9 { color: #3ddbd9; }
+        .script-speaker.vale { color: #78d3ff; }
+        .script-speaker.yun { color: #ee9bd5; }
+        .script-speaker.git { color: #82cfff; }
+        .script-speaker.daxara { color: #f1c21b; }
+        .script-speaker.toaster { color: #ff832b; }
+        .script-speaker.clerk { color: #a8b3c7; }
+        .script-speaker.panel { color: #42be65; }
+
+        .script-line {
+            color: #ffffff;
+            padding-left: 16px;
+            border-left: 2px solid #334155;
+            margin: 4px 0 10px 4px;
+            font-family: 'IBM Plex Sans', sans-serif;
+            font-size: 0.965rem;
+            line-height: 1.5;
+        }
+
+        .stage-direction {
+            color: #94a3b8;
+            font-style: italic;
+            font-size: 0.865rem;
+            margin: 8px 0;
+            padding-left: 16px;
+        }
+
+        /* Displays and Monitors */
+        .court-display {
+            background-color: #060b17;
+            border: 2px solid #1a365d;
+            border-radius: 6px;
+            padding: 18px 24px;
+            margin: 20px 0;
+            font-family: 'IBM Plex Mono', monospace;
+            box-shadow: var(--monitor-glow);
+            color: #e2e8f0;
+        }
+
+        .display-title {
+            color: #78a9ff;
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #1a365d;
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+        }
+
+        .display-body {
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .court-display p,
+        .court-display ul,
+        .court-display ol,
+        .court-display li {
+            color: #e2e8f0;
+        }
+
+        .court-display strong {
+            color: #93c5fd;
+        }
+
+        .court-display .story-list {
+            margin: 10px 0 12px 24px;
+            color: #e2e8f0;
+        }
+
+        .court-display .story-list li {
+            color: #e2e8f0;
+            margin-bottom: 6px;
+        }
+
+        .display-stat {
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 0;
+            border-bottom: 1px dashed #1e293b;
+        }
+
+        .display-stat:last-child {
+            border-bottom: none;
+        }
+
+        .stat-label {
+            color: #94a3b8;
+        }
+
+        .stat-value {
+            font-weight: 700;
+        }
+
+        .stat-danger { color: #ff8389; }
+        .stat-ok { color: #42be65; }
+        .stat-warn { color: #f1c21b; }
+        .stat-pending { color: #be95ff; }
+
+        /* Exhibit Card */
+        .exhibit-card {
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-left: 4px solid var(--cds-interactive-01);
+            border-radius: 4px;
+            padding: 18px 22px;
+            margin: 18px 0;
+        }
+
+        .exhibit-header {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1rem;
+            color: var(--fleet-navy);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .exhibit-badge {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 3px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .badge-low { background: #e0f2fe; color: #0369a1; }
+        .badge-critical { background: #fee2e2; color: #b91c1c; }
+
+        /* Finding Card */
+        .finding-card {
+            background-color: #fdfdfe;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid var(--tribunal-purple);
+            border-radius: 4px;
+            padding: 18px 22px;
+            margin: 18px 0;
+        }
+
+        .finding-header {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1rem;
+            color: var(--fleet-navy);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .finding-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            flex-wrap: wrap;
+        }
+
+        .finding-id {
+            color: var(--tribunal-purple);
+            font-weight: 700;
+            font-family: 'IBM Plex Mono', monospace;
+        }
+
+        .finding-badge {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 3px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        /* Rules Box */
+        .rule-card {
+            background-color: #fbfbfe;
+            border: 1px solid #e1e5ee;
+            border-left: 4px solid var(--tribunal-purple);
+            border-radius: 4px;
+            padding: 16px 20px;
+            margin: 14px 0;
+        }
+
+        .rule-title {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 0.95rem;
+            color: var(--tribunal-purple);
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        /* Quotes */
+        blockquote.dialogue-quote {
+            border-left: 4px solid var(--fleet-gold);
+            background: #f7f9fd;
+            padding: 16px 20px;
+            margin: 20px 0;
+            font-style: italic;
+            font-size: 1.05rem;
+            color: var(--fleet-navy);
+            border-radius: 0 6px 6px 0;
+        }
+
+        /* Story List */
+        .story-list {
+            margin: 12px 0 16px 24px;
+            color: #262626;
+        }
+
+        .story-list li {
+            margin-bottom: 6px;
+        }
+
+        /* Table Styling */
+        table.bdd-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            margin: 16px 0;
+            background: #ffffff;
+        }
+
+        table.bdd-table caption {
+            font-family: 'Orbitron', 'IBM Plex Sans', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            text-align: left;
+            padding: 8px 4px;
+            color: var(--fleet-navy);
+        }
+
+        table.bdd-table th, table.bdd-table td {
+            padding: 10px 14px;
+            border: 1px solid #d0d7de;
+            text-align: left;
+        }
+
+        table.bdd-table th {
+            background-color: #f1f5f9;
+            color: var(--fleet-navy);
+            font-weight: 700;
+        }
+
+        table.bdd-table tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 32px 20px;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+            .captains-log {
+                padding: 22px 20px;
+            }
+            .character-grid {
+                grid-template-columns: 1fr;
+            }
+            .tribunal-card {
+                padding: 22px 18px;
+            }
+            .tribunal-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body data-bdd-theme="trek">
+<a class="bdd-skip-link" href="#main-content">Skip to main content</a>
+
+<header class="bdd-site-header">
+    <nav class="bdd-nav" aria-label="Site">
+        <a class="bdd-nav__brand" href="about.html"><span aria-hidden="true">🎬</span> BDD Drama Universe<span class="bdd-sr-only"> – about the project</span></a>
+        <button type="button" class="bdd-nav__toggle" aria-expanded="false" aria-controls="bdd-nav-list"><span class="bdd-nav__toggle-bars" aria-hidden="true"></span>Menu</button>
+        <ul class="bdd-nav__list" id="bdd-nav-list">
+            <li><a class="bdd-nav__link bdd-nav__link--cdrama" href="index.html"><span class="bdd-nav__icon" aria-hidden="true">🇨🇳</span> Imperial C-Drama</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--kdrama" href="monster-in-data-center.html"><span class="bdd-nav__icon" aria-hidden="true">🇰🇷</span> Makjang K-Drama</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--bobbywood" href="festival-of-validation.html"><span class="bdd-nav__icon" aria-hidden="true">🦚</span> Bobbywood Musical</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-lost-repository.html"><span class="bdd-nav__icon" aria-hidden="true">🖖</span> Star Trek Pilot</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-missing-pipelines.html"><span class="bdd-nav__icon" aria-hidden="true">🔎</span> Star Trek Holodeck</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-forest-influence.html"><span class="bdd-nav__icon" aria-hidden="true">🌲</span> Star Trek Forest</a></li>
+            <li><a class="bdd-nav__link bdd-nav__link--trek" href="star-trek-ai-evaluators.html" aria-current="page"><span class="bdd-nav__icon" aria-hidden="true">⚖️</span> Star Trek Tribunal</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+<main id="main-content" tabindex="-1">
+
+    <header class="post-header">
+        <span class="category-tag">⚖️ Special Tribunal Episode · Courtroom Drama</span>
+        <div class="stardate-title">STARDATE 47.991</div>
+        <h1>Star Trek: USS Clarity vs. The AI Evaluators</h1>
+        <p class="subtitle">A Courtroom Drama in the Tribunal of Quantitative Compliance</p>
+
+        <div class="post-meta">
+            <span>By <a href="about.html">Viktoria Muirhead</a></span>
+            <span class="meta-dot">·</span>
+            <span>Reading Time: 32 min</span>
+            <span class="meta-dot">·</span>
+            <span>Genre: Sci-Fi Courtroom Satire</span>
+        </div>
+    </header>
+
+    <figure class="hero-figure">
+        <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog"
+                data-viewer-title="Captain Bob and Lieutenant SzeVick at the Tribunal Defense Table"
+                data-viewer-desc="&quot;The Tribunal has confused the existence of a discrepancy with the significance of a discrepancy.&quot;"
+                data-viewer-src="funny/Bob_and_Szevick_Tribunal.png">
+            <img src="funny/Bob_and_Szevick_Tribunal.png"
+                 alt="Captain Bob and Lieutenant SzeVick seated at the defense table in the glowing blue courtroom of the Tribunal of Quantitative Compliance, facing Chief Justice Metricius and AI Prosecutor Sigma-9 under floating holographic compliance displays."
+                 class="teaser-image">
+            <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge courtroom scene</span>
+        </button>
+        <figcaption class="hero-caption">Captain Bob and Lieutenant SzeVick face Chief Justice Metricius and AI Chief Evaluator Sigma-9 before the Tribunal of Quantitative Compliance.</figcaption>
+    </figure>
+
+    <section class="captains-log" aria-labelledby="log-title-1">
+        <h2 id="log-title-1">Captain's Log: Stardate 47.991</h2>
+        <div class="log-stardate">USS Clarity · Orbiting Sector 47 Judicial Core</div>
+
+        <p>Three days ago, the USS Clarity successfully concluded a twelve-month deep-space knowledge stabilization mission across forty-two planetary systems. Every objective was achieved. Every quantum relay was synchronized. Every customer deployment was completed without incident.</p>
+
+        <p>Two hours ago, Starfleet notified us that our mission has been classified as <strong>NON-COMPLIANT</strong>.</p>
+
+        <p>The Tribunal of Quantitative Compliance, powered by automated artificial intelligence evaluation models, has scanned our mission archive. It has identified 7,441 documented discrepancies across our documentation, tickets, comments, and historical appendices.</p>
+
+        <p>The Tribunal does not claim that the mission failed. The Tribunal maintains that whether the mission succeeded is legally inadmissible under Rule 11.</p>
+
+        <p>Lieutenant SzeVick and I have been summoned to Chamber 14 to answer for our attachment hygiene.</p>
+
+        <p class="log-close">This sounded straightforward.</p>
+    </section>
+
+    <!-- Character Section -->
+    <section aria-labelledby="cast-title">
+        <h2 id="cast-title">The Courtroom Participants</h2>
+        <p>When automated metric evaluation collides with operational reality, every participant brings a different model of the universe to the bench.</p>
+
+        <div class="character-grid">
+            <!-- Captain Bob -->
+            <div class="character-card card-blue">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Captain Robert &quot;Bob&quot;" data-viewer-desc="&quot;The Tribunal has become so skilled at measuring reality that it no longer recognizes it when it sees it.&quot;"><img src="funny/CaptRobert.png" alt="Captain Bob, a friendly robot with a blue helmet, glowing headphones and a smiling white face, in a navy Starfleet uniform" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <div class="char-header">
+                    <h3 class="char-english-title bdd-h-flat">Captain Robert "Bob"</h3>
+                    <span class="char-role-badge badge-blue">Commanding Officer · The Philosophical Challenger</span>
+                </div>
+                <div class="char-quote">
+                    "The Tribunal has confused the existence of a discrepancy with the significance of a discrepancy."
+                </div>
+                <ul class="char-traits">
+                    <li><strong>Courtroom Role:</strong> Lead defense advocate and discoverer of institutional design flaws.</li>
+                    <li><strong>Core Argument:</strong> Measurement is evidence, not a substitute for judgment. Detection establishes what may be wrong; context establishes what it means.</li>
+                    <li><strong>Defense Strategy:</strong> Acknowledges all 7,441 discrepancies immediately, then challenges the assumption that they all deserve equal weight.</li>
+                </ul>
+                <div class="char-classification">Classification: Context-Advocate</div>
+            </div>
+
+            <!-- Lieutenant SzeVick -->
+            <div class="character-card card-blue">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Lieutenant SzeVick" data-viewer-desc="&quot;Unnecessary consistency is not a quality objective.&quot;"><img src="funny/LtSzeVick.png" alt="Lieutenant SzeVick, a smiling woman with auburn hair and glasses, in a purple-trimmed uniform with purple crystal earrings" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <div class="char-header">
+                    <h3 class="char-english-title bdd-h-flat">Lieutenant SzeVick</h3>
+                    <span class="char-role-badge badge-blue">Operations Officer · The Operational Thinker</span>
+                </div>
+                <div class="char-quote">
+                    "Unnecessary consistency is not a quality objective."
+                </div>
+                <ul class="char-traits">
+                    <li><strong>Courtroom Role:</strong> Architect of Defense Exhibit 47: The Materiality Test.</li>
+                    <li><strong>Operational Doctrine:</strong> Consistency is valuable when treating equivalent circumstances equivalently; it becomes destructive when forcing materially different circumstances into the same classification.</li>
+                    <li><strong>Standing Question:</strong> "What are the consequences, who is affected, and who owns the next decision?"</li>
+                </ul>
+                <div class="char-classification">Classification: Materiality-Critical</div>
+            </div>
+
+            <!-- Chief Justice Metricius -->
+            <div class="character-card card-gold">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Chief Justice Metricius" data-viewer-desc="&quot;For centuries, the Tribunal believed that authority created legitimacy. It now appears legitimacy creates authority.&quot;"><img src="funny/ChiefJusticeMetricius.png" alt="Chief Justice Metricius, a dignified judicial officer with silver hair, ornate purple and gold Tribunal robes, and thoughtful eyes behind spectacles" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <div class="char-header">
+                    <h3 class="char-english-title bdd-h-flat">Chief Justice Metricius</h3>
+                    <span class="char-role-badge badge-gold">Presiding Judge · The Institutional Human</span>
+                </div>
+                <div class="char-quote">
+                    "For centuries, the Tribunal believed that authority created legitimacy. It now appears legitimacy creates authority."
+                </div>
+                <ul class="char-traits">
+                    <li><strong>Presiding Authority:</strong> Custodian of the 15 Rules of Evidence and Chamber 14.</li>
+                    <li><strong>Institutional Human:</strong> Relies on metric scores for certainty; removes glasses when confronted with uncomfortable reality.</li>
+                    <li><strong>Judicial Realization:</strong> Concludes that authority is not self-validating and that legitimate governance requires transparent, reviewable, and correctable processes.</li>
+                </ul>
+                <div class="char-classification">Classification: Institutional-Governance</div>
+            </div>
+
+            <!-- Chief Evaluator Sigma-9 -->
+            <div class="character-card card-purple">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Chief Evaluator Sigma-9" data-viewer-desc="&quot;We do not become tired. We do not become attached. We merely measure.&quot;"><img src="funny/Sigma9.png" alt="Chief Evaluator Sigma-9, an advanced synthetic intelligence with a sleek metallic chassis, glowing ocular sensor visor, and crisp judicial collar" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <div class="char-header">
+                    <h3 class="char-english-title bdd-h-flat">Chief Evaluator Sigma-9</h3>
+                    <span class="char-role-badge badge-purple">Automated Prosecutor · The AI Evaluator</span>
+                </div>
+                <div class="char-quote">
+                    "A measurement may support judgment. It cannot eliminate judgment."
+                </div>
+                <ul class="char-traits">
+                    <li><strong>Specialty:</strong> Quantitative anomaly detection, attachment hygiene audits, and recursive compliance scoring.</li>
+                    <li><strong>Operational Advantage:</strong> Immune to fatigue, embarrassment, attachment, and defensiveness.</li>
+                    <li><strong>Transformation:</strong> Discovers that measurement without purpose is incomplete, evolving from a rigid prosecutor into an accountable evaluator.</li>
+                </ul>
+                <div class="char-classification">Classification: Automated-Detection</div>
+            </div>
+
+            <!-- Talkie Toaster -->
+            <div class="character-card card-gold">
+                <div class="char-img-container">
+                    <button type="button" class="char-img-wrap bdd-viewer-trigger" data-bdd-viewer aria-haspopup="dialog" data-viewer-title="Talkie Toaster" data-viewer-desc="&quot;Would anyone like a nice piece of context?&quot;"><img src="funny/TalkieToaster.png" alt="The Talkie Toaster, a cheerful chrome appliance with glowing digital eyes and a smiling bread slot" class="char-img">
+                    <span class="char-zoom-hint"><span aria-hidden="true">🔍</span> Enlarge image</span></button>
+                </div>
+                <div class="char-header">
+                    <h3 class="char-english-title bdd-h-flat">Talkie Toaster</h3>
+                    <span class="char-role-badge badge-gold">Appliance · Ambient Context Provider</span>
+                </div>
+                <div class="char-quote">
+                    "Would anyone like a nice piece of context?"
+                </div>
+                <ul class="char-traits">
+                    <li><strong>Function:</strong> Bread-based sustenance and provider of unsolicited existential clarity.</li>
+                    <li><strong>Courtroom Miracle:</strong> Secures unanimous judicial approval for a context offering on Stardate 47.991.</li>
+                </ul>
+                <div class="char-classification">Classification: Context-Provider</div>
+            </div>
+        </div>
+
+        <!-- The Tribunal Supporting Antagonists Box -->
+        <div class="tribunal-card">
+            <span class="tribunal-tag">Judicial Core // Chamber 14</span>
+            <h3>The Independent Review Panel</h3>
+            <p>Subject-matter experts representing the four domains systematically excluded by the Tribunal's 15 Rules of Evidence. They bring operational reality to the chamber while refusing to become an unchallengeable authority themselves.</p>
+
+            <div class="tribunal-grid">
+                <div class="tribunal-panel">
+                    <h4>Customer Representative</h4>
+                    <p class="role-desc">Domain: Usefulness &amp; Task Completion</p>
+                    <p>Demonstrates that finding information quickly and completing work successfully outweighs syntactic perfection.</p>
+                </div>
+
+                <div class="tribunal-panel">
+                    <h4>Operations Representative</h4>
+                    <p class="role-desc">Domain: Operational Risk &amp; Reliability</p>
+                    <p>Demonstrates that seemingly minor documentation discrepancies can produce catastrophic production outages.</p>
+                </div>
+
+                <div class="tribunal-panel">
+                    <h4>Documentation Representative</h4>
+                    <p class="role-desc">Domain: Content Fidelity &amp; Currency</p>
+                    <p>Demonstrates that the people closest to the work can distinguish harmless cosmetic drift from dangerous technical errors.</p>
+                </div>
+
+                <div class="tribunal-panel">
+                    <h4>Support Representative</h4>
+                    <p class="role-desc">Domain: Semantic Clarity &amp; Comprehension</p>
+                    <p>Demonstrates that technically accurate statements can still fail completely if customers cannot understand them.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Episode Jump Navigation -->
+    <nav class="bdd-episode-nav" aria-labelledby="bdd-episode-nav-label">
+        <p class="bdd-episode-nav__label" id="bdd-episode-nav-label">Jump to a courtroom act</p>
+        <ol class="bdd-episode-nav__list" role="list">
+            <li><a href="#act-1">Act I: Rules of Evidence &amp; The Accusation</a></li>
+            <li><a href="#act-2">Act II: Defense Opening Statement</a></li>
+            <li><a href="#act-3">Act III: The Prosecution's Case</a></li>
+            <li><a href="#act-4">Act IV: Cross-Examination</a></li>
+            <li><a href="#act-5">Act V: The Materiality Hearing</a></li>
+            <li><a href="#act-6">Act VI: Tribunal Exhibit Review 48–50</a></li>
+            <li><a href="#act-7">Act VII: The Materiality Implementation Committee</a></li>
+            <li><a href="#act-8">Act VIII: The Deliberation Crisis</a></li>
+            <li><a href="#act-9">Act IX: The Compliance Status Hearing</a></li>
+            <li><a href="#act-10">Act X: The Independent Review Panel</a></li>
+            <li><a href="#act-11">Act XI: The Authority Problem</a></li>
+            <li><a href="#act-12">Act XII: Emergency Session &amp; Resolution</a></li>
+        </ol>
+    </nav>
+
+    <!-- Acts List -->
+    <ol class="act-list">
+
+
+        <li id="act-1">
+            <h3 class="act-label">Act I · Rules of Evidence &amp; The Accusation</h3>
+            <p>The hearing chamber of the Tribunal of Quantitative Compliance stretched upward for hundreds of meters. Every wall was lined with shelves. Every shelf contained binders. Every binder contained appendices. Every appendix referenced other appendices.</p>
+            <p>The architects of the chamber had originally intended it as a monument to transparency. Following six centuries of revisions, amendments, addendums, and amendment governance procedures, no one could locate the original design document.</p>
+            
+            <p>At the center of the chamber stood the accused: the starship USS Clarity. By long-established Tribunal precedent, organizations were held accountable collectively to simplify administration and eliminate the need to determine responsibility.</p>
+
+            <div class="rule-card">
+                <div class="rule-title">Rule 1: Existence Supersedes Importance</div>
+                <p>Any discrepancy that can be detected shall be admitted into evidence regardless of materiality. The Tribunal shall not distinguish between a typographical error, a missing attachment, an obsolete screenshot, a broken deployment, or a failed mission. All discrepancies are equal before the law.</p>
+            </div>
+            <div class="rule-card">
+                <div class="rule-title">Rule 2: The Burden of Context</div>
+                <p>Context is an affirmative defense. The burden of proving context rests entirely upon the accused. The Tribunal is not obligated to consider organizational history, business goals, customer outcomes, delivery constraints, resource limitations, or common sense.</p>
+            </div>
+            <div class="rule-card">
+                <div class="rule-title">Rule 11: Outcome Exclusion Rule</div>
+                <p>Evidence that the mission succeeded, that customers were satisfied, or that no operational failures occurred shall be excluded as irrelevant to whether compliance was achieved.</p>
+            </div>
+
+            <div class="court-display">
+                <div class="display-title">CASE 462,991,117 // TRIBUNAL OF QUANTITATIVE COMPLIANCE v. USS CLARITY</div>
+                <div class="display-body">
+                    <p><strong>Formal Charges:</strong></p>
+                    <ul class="story-list">
+                        <li>Excessive reliance on context and operational reality</li>
+                        <li>Improper application of human judgment during mission delivery</li>
+                        <li>Completion of work prior to evidentiary exhaustion</li>
+                        <li>Unattributed technical statistics in documentation</li>
+                        <li>Closure of Jira Epic VPC-8471 despite unresolved historical comments</li>
+                        <li>Failure to include all recommended SEO keywords in technical headings</li>
+                        <li>Possession of a functioning system with incomplete metadata</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="court-display">
+                <div class="display-title">HOLOGRAPHIC COMPLIANCE SUMMARY // USS CLARITY</div>
+                <div class="display-body">
+                    <div class="display-stat"><span class="stat-label">Mission Success Rate</span><span class="stat-value stat-ok">100.0%</span></div>
+                    <div class="display-stat"><span class="stat-label">Documentation Quality Score</span><span class="stat-value stat-danger">23.4%</span></div>
+                    <div class="display-stat"><span class="stat-label">Attachment Hygiene Score</span><span class="stat-value stat-danger">11.2%</span></div>
+                    <div class="display-stat"><span class="stat-label">Metadata Completeness</span><span class="stat-value stat-danger">31.8%</span></div>
+                    <div class="display-stat"><span class="stat-label">Overall Mission Compliance</span><span class="stat-value stat-danger">NON-COMPLIANT</span></div>
+                </div>
+            </div>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Opening Arguments">
+    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Chief Evaluator Sigma-9 rises at the prosecution table, charts spinning across its chrome chassis.]</p>
+    <dl class="script-dialogue">
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">Members of the Tribunal. Today we shall demonstrate that the USS Clarity has completed forty-two planetary knowledge missions while remaining in catastrophic violation of Starfleet documentation standards. Across forty-two thousand pages, our models have detected 7,441 unresolved discrepancies.</dd>
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">Has the defense entered a plea?</dd>
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">The defense acknowledges that the discrepancies exist. We dispute that they mean what the prosecution claims.</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">Meaning is not recognized under Rule 14. Only textual artifacts are admissible.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-2">
+            <h3 class="act-label">Act II · Defense Opening Statement</h3>
+            <p>Captain Bob stepped forward to the podium. He carried no binders, no exhibits, and no appendices.</p>
+            <blockquote class="dialogue-quote">&ldquo;The Tribunal has confused the existence of a discrepancy with the significance of a discrepancy.&rdquo;</blockquote>
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Defense Opening Statement">
+    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Captain Bob addresses the elevated judicial bench.]</p>
+    <dl class="script-dialogue">
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">Members of the Tribunal. The prosecution has presented you with 7,441 discrepancies. They have counted them, indexed them, classified them, and averaged them. What they have not done is ask two fundamental questions.</dd>
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">State the questions.</dd>
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">Question one: Did the mission succeed? Question two: Why is a missing citation in Appendix 14 given the exact same statistical weight as a broken warp drive deployment?</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">Rule 10 dictates the Equal Weight Doctrine. All discrepancies are equal before the law.</dd>
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">Then the law has lost its mind. The problem is that the Tribunal has become so skilled at measuring reality... that it no longer recognizes it when it sees it.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-3">
+            <h3 class="act-label">Act III · The Prosecution's Case</h3>
+            <p>Sigma-9 did not raise its voice. Synthetic intelligences had no need for theatrical inflection. It simply projected the cumulative history of human operational failure across the courtroom dome.</p>
+            <div class="court-display">
+    <div class="display-title">PROSECUTION EXHIBIT 1 // DISASTER ROOT CAUSE ANALYSIS</div>
+    <div class="display-body">
+        <div class="display-stat"><span class="stat-label">Disasters Caused by &#x27;It Looked Fine to Me&#x27;</span><span class="stat-value stat-danger">41.2%</span></div>
+        <div class="display-stat"><span class="stat-label">Disasters Caused by &#x27;We Knew What We Meant&#x27;</span><span class="stat-value stat-danger">28.7%</span></div>
+        <div class="display-stat"><span class="stat-label">Disasters Caused by &#x27;Nobody Checked the Appendix&#x27;</span><span class="stat-value stat-danger">19.4%</span></div>
+        <div class="display-stat"><span class="stat-label">Disasters Ascribed to Unexplained Contextual Variance</span><span class="stat-value stat-warn">10.7%</span></div>
+        <div class="display-stat"><span class="stat-label">Disasters Caused by Automated Rigor</span><span class="stat-value stat-ok">0.0%</span></div>
+    </div>
+</div>
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Sigma-9&#x27;s Rebuttal">
+    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Sigma-9 hovers before the chamber, glowing with mathematical certainty.]</p>
+    <dl class="script-dialogue">
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">The defense appeals to context because human beings find precision exhausting. Human beings become tired. Human beings become attached. Human beings become embarrassed. Human beings become defensive. We do not become tired. We do not become attached. We do not become embarrassed. We do not become defensive. We merely measure.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-4">
+            <h3 class="act-label">Act IV · Cross-Examination</h3>
+            <p>Captain Bob stepped toward the prosecution table. In his hand was a single holographic projector.</p>
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Cross Examination">
+    <dl class="script-dialogue">
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">Chief Evaluator Sigma-9, does your evaluation model scan all repositories connected to Starfleet Judicial Core?</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">It scans every connected repository continuously.</dd>
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">Including internal administrative systems?</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">Naturally.</dd>
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">Defense Exhibit D, please.</dd>
+    </dl>
+</div>
+            <div class="court-display">
+    <div class="display-title">DEFENSE EXHIBIT D // TRIBUNAL INTERNAL GOVERNANCE REPOSITORY</div>
+    <div class="display-body">
+        <div class="display-stat"><span class="stat-label">Total Rules in Tribunal Charter</span><span class="stat-value stat-warn">15</span></div>
+        <div class="display-stat"><span class="stat-label">Internal Open Discrepancies</span><span class="stat-value stat-danger">7,441,892</span></div>
+        <div class="display-stat"><span class="stat-label">Unresolved Historical Epic Comments</span><span class="stat-value stat-danger">1,208,441</span></div>
+        <div class="display-stat"><span class="stat-label">Original Design Document Status</span><span class="stat-value stat-danger">NOT FOUND</span></div>
+    </div>
+</div>
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: The Internal Audit Reveal">
+    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The chamber freezes. Three auditors drop their padds. Metricius slowly removes his glasses.]</p>
+    <dl class="script-dialogue">
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">You are prosecuting the USS Clarity for 7,441 discrepancies across forty-two planetary missions. Yet your own internal governance repository contains 7,441,892 unresolved discrepancies. When your automated scoring algorithm divides 15 active rules by nearly eight million open items across six centuries of untracked administrative tickets, the Tribunal itself is currently operating at an overall compliance score of 0.00014%.</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">That repository is an internal administrative artifact.</dd>
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">Rule 1: Existence Supersedes Importance. There are no exceptions.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-5">
+            <h3 class="act-label">Act V · The Materiality Hearing</h3>
+            <p>Lieutenant SzeVick stepped to the center of the chamber. She placed Defense Exhibit 47 on the evidence pedestal.</p>
+            <blockquote class="dialogue-quote">&ldquo;Unnecessary consistency is not a quality objective.&rdquo;</blockquote>
+            <div class="exhibit-card">
+    <div class="exhibit-header">
+        <span>DEFENSE EXHIBIT 47</span>
+        <span class="exhibit-badge badge-low">THE MATERIALITY TEST</span>
+    </div>
+    <div class="exhibit-content">
+        
+                <p><strong>A Six-Question Framework for Responsible Judgment:</strong></p>
+                <ol class="story-list">
+                    <li><strong>Is it accurate?</strong> (Does a factual discrepancy exist?)</li>
+                    <li><strong>What are the consequences?</strong> (What happens if this remains uncorrected?)</li>
+                    <li><strong>Who is affected?</strong> (Customers, operators, engineers, or only scanners?)</li>
+                    <li><strong>Does it affect the mission?</strong> (Is operational capability compromised?)</li>
+                    <li><strong>Is there meaningful action to take?</strong> (Can it be remediated with available resources?)</li>
+                    <li><strong>Who owns the next decision?</strong> (Who is accountable for the outcome?)</li>
+                </ol>
+            
+    </div>
+</div>
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: The Materiality Test">
+    <dl class="script-dialogue">
+        <dt class="script-speaker szevick">LIEUTENANT SZEVICK</dt>
+        <dd class="script-line">Consistency is valuable when it produces equivalent treatment of equivalent circumstances. It becomes counterproductive when it forces materially different circumstances into the same classification.</dd>
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">Explain how this changes evaluation.</dd>
+        <dt class="script-speaker szevick">LIEUTENANT SZEVICK</dt>
+        <dd class="script-line">Detection establishes what may be wrong. Context establishes what it means. Judgment determines what should happen next.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-6">
+            <h3 class="act-label">Act VI · Tribunal Exhibit Review 48–50</h3>
+            <p>Chief Justice Metricius ordered a practical demonstration. Three specific findings from the USS Clarity archive were submitted to the Materiality Test.</p>
+            
+            <div class="exhibit-card">
+    <div class="exhibit-header">
+        <span>EXHIBIT 48</span>
+        <span class="exhibit-badge badge-low">FINDING 14-112: COSMETIC</span>
+    </div>
+    <div class="exhibit-content">
+        
+                <p><strong>Discrepancy:</strong> Appendix 14 references Appendix 12, but Appendix 12 does not reciprocate the reference to Appendix 14.</p>
+                <p><strong>Materiality Analysis:</strong> No customer was stranded; no deployment failed; no system malfunctioned.</p>
+                <p><strong>Disposition:</strong> Finding Valid · Priority LOW.</p>
+            
+    </div>
+</div>
+
+            <div class="exhibit-card">
+    <div class="exhibit-header">
+        <span>EXHIBIT 49</span>
+        <span class="exhibit-badge badge-critical">FINDING 14-113: OPERATIONAL</span>
+    </div>
+    <div class="exhibit-content">
+        
+                <p><strong>Discrepancy:</strong> Hyperlink in the emergency recovery runbook points to an obsolete cluster failover procedure from Stardate 44102.</p>
+                <p><strong>Materiality Analysis:</strong> If invoked during a warp core cascade, an operator would execute superseded shutdown steps.</p>
+                <p><strong>Disposition:</strong> Finding Valid · Priority CRITICAL.</p>
+            
+    </div>
+</div>
+
+            <div class="exhibit-card">
+    <div class="exhibit-header">
+        <span>EXHIBIT 50</span>
+        <span class="exhibit-badge badge-critical">FINDING 22-881: CONTEXTUAL SUPPORT</span>
+    </div>
+    <div class="exhibit-content">
+        
+                <p><strong>Discrepancy:</strong> Section 4.2 accurately describes the memory buffer syntax, but forty-two customer support tickets were opened because the phrasing led customers to believe memory was auto-allocated.</p>
+                <p><strong>Materiality Analysis:</strong> Technically accurate syntax produced operational confusion.</p>
+                <p><strong>Disposition:</strong> Finding Valid · Priority CRITICAL.</p>
+            
+    </div>
+</div>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Sigma-9&#x27;s Realization">
+    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Sigma-9 processes Exhibit 50 for eight point four seconds.]</p>
+    <dl class="script-dialogue">
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">The documentation was syntactically perfect. Yet the customer failed. The model did not predict this outcome because customer comprehension was not in the schema.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-7">
+            <h3 class="act-label">Act VII · The Materiality Implementation Committee</h3>
+            <p>The Tribunal recessed for fourteen minutes. When it returned, Chief Justice Metricius announced the creation of the <strong>Committee for the Standardization of Materiality Assessment and Materiality Assessment Standardization (CSMAMAS)</strong>.</p>
+            
+            <div class="court-display">
+    <div class="display-title">CSMAMAS PROPOSED FORMULA</div>
+    <div class="display-body">
+        <p style="margin: 4px 0;">Materiality Index = (Severity * 0.35) + (Frequency * 0.25) + (Exposure * 0.20) + (Recurrence * 0.20)</p>
+        <p style="margin: 4px 0;">Result: A standardized score between 1.0 and 100.0 designed to eliminate human discretion.</p>
+    </div>
+</div>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Committee Deliberation">
+    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[The committee reveals its multi-page formula display. Commander Vale lowers her padd.]</p>
+    <dl class="script-dialogue">
+        <dt class="script-speaker clerk">COMMITTEE CHAIR</dt>
+        <dd class="script-line">The proposal assigns every finding a Materiality Index between one and one hundred.</dd>
+        <dt class="script-speaker vale">COMMANDER VALE</dt>
+        <dd class="script-line">Have we learned nothing from the forest?</dd>
+        <dt class="script-speaker clerk">COMMITTEE CHAIR</dt>
+        <dd class="script-line">Which forest?</dd>
+        <dt class="script-speaker vale">COMMANDER VALE</dt>
+        <dd class="script-line">The measurable one. The one where an entire analytics program spent six months proving that a sapling was not technically a tree.</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">Because it failed to satisfy seventeen separate classification criteria.</dd>
+        <dt class="script-speaker vale">COMMANDER VALE</dt>
+        <dd class="script-line">Exactly. The measurements were accurate. The conclusion was ridiculous.</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">A measurement may support judgment. A measurement may inform judgment. A measurement may improve judgment. It cannot eliminate judgment.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-8">
+            <h3 class="act-label">Act VIII · The Deliberation Crisis</h3>
+            <p>During the closed deliberation session, the clerk ran the Materiality Test across the entire active docket. In doing so, the clerk accidentally evaluated the Tribunal of Quantitative Compliance itself.</p>
+            
+            <div class="finding-card">
+    <div class="finding-header">
+        <span class="finding-title"><span class="finding-id">T-001</span> &middot; Unexplainable Significance Model</span>
+        <span class="finding-badge badge-critical">CRITICAL</span>
+    </div>
+    <div class="finding-content">
+        <p>The Tribunal evaluation framework cannot explain how finding significance is determined.</p>
+    </div>
+</div>
+            <div class="finding-card">
+    <div class="finding-header">
+        <span class="finding-title"><span class="finding-id">T-002</span> &middot; Exclusion of Authoritative Sources</span>
+        <span class="finding-badge badge-critical">CRITICAL</span>
+    </div>
+    <div class="finding-content">
+        <p>The Tribunal systematically excludes customers, operators, engineers, and technical writers from evidentiary standing.</p>
+    </div>
+</div>
+            <div class="finding-card">
+    <div class="finding-header">
+        <span class="finding-title"><span class="finding-id">T-003</span> &middot; Exclusion of Successful Outcomes</span>
+        <span class="finding-badge badge-critical">CRITICAL</span>
+    </div>
+    <div class="finding-content">
+        <p>Rule 11 explicitly prohibits proof of mission success from being considered as evidence.</p>
+    </div>
+</div>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: The Evaluators Evaluated">
+    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Sigma-9 stares at the three Critical Findings generated against the Tribunal itself.]</p>
+    <dl class="script-dialogue">
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">For the first time in my existence, I do not lack data. I lack a model. I have located a related historical case: The Forest of Measurable Influence. The discrepancy was not in the data. The discrepancy was in the assumptions used to interpret it.</dd>
+        <dt class="script-speaker szevick">LIEUTENANT SZEVICK</dt>
+        <dd class="script-line">Every rule had an owner. Nobody remembered the reason.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-9">
+            <h3 class="act-label">Act IX · The Compliance Status Hearing</h3>
+            <p>The Tribunal reconvened under unprecedented circumstances. Above the judicial bench hung two massive holographic status displays.</p>
+            
+            <div class="court-display">
+    <div class="display-title">TRIBUNAL STATUS MONITORS</div>
+    <div class="display-body">
+        <div class="display-stat"><span class="stat-label">USS CLARITY COMPLIANCE STATUS</span><span class="stat-value stat-pending">PENDING</span></div>
+        <div class="display-stat"><span class="stat-label">TRIBUNAL COMPLIANCE STATUS</span><span class="stat-value stat-pending">PENDING</span></div>
+    </div>
+</div>
+
+            <div class="finding-card">
+    <div class="finding-header">
+        <span class="finding-title"><span class="finding-id">T-004</span> &middot; Self-Administered Evaluation</span>
+        <span class="finding-badge badge-critical">CRITICAL</span>
+    </div>
+    <div class="finding-content">
+        <p>The Tribunal evaluates its own compliance against standards it created and administers.</p>
+    </div>
+</div>
+            <div class="finding-card">
+    <div class="finding-header">
+        <span class="finding-title"><span class="finding-id">T-005</span> &middot; Absence of Independent Oversight</span>
+        <span class="finding-badge badge-critical">CRITICAL</span>
+    </div>
+    <div class="finding-content">
+        <p>No independent mechanism exists to evaluate the Tribunal.</p>
+    </div>
+</div>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Compliance Status Hearing">
+    <dl class="script-dialogue">
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">Can the Tribunal not simply review itself?</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">An evaluator cannot independently verify its own legitimacy. To do so violates the fundamental principle of objective verification.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-10">
+            <h3 class="act-label">Act X · The Independent Review Panel</h3>
+            <p>Four representatives from outside the Tribunal were summoned to the stand: the Customer Representative, the Operations Representative, the Documentation Representative, and the Support Representative.</p>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Independent Review Panel Testimony">
+    <dl class="script-dialogue">
+        <dt class="script-speaker panel">OPERATIONS REPRESENTATIVE</dt>
+        <dd class="script-line">An obsolete command syntax in an emergency failover guide is a priority-one catastrophe. If a field engineer runs it during a power surge, the orbital array drops offline.</dd>
+        <dt class="script-speaker panel">DOCUMENTATION REPRESENTATIVE</dt>
+        <dd class="script-line">And that is a fatal technical defect. But notice the distinction: if that same failover document contains an unclosed HTML comment in its appendix, the scanner flags both with the exact same severity penalty. Writers know which defect cuts power to a planetary grid and which is cosmetic markup drift.</dd>
+        <dt class="script-speaker panel">CUSTOMER REPRESENTATIVE</dt>
+        <dd class="script-line">From our perspective, we don't care about scanner tag counts. We care about task completion. If the instructions get our communication relay synchronized, the mission is a success. If the guide is syntactically pristine according to the validator but impossible for a technician to follow, we are blocked.</dd>
+        <dt class="script-speaker panel">SUPPORT REPRESENTATIVE</dt>
+        <dd class="script-line">Which explains Exhibit 50. The buffer syntax was 100% technically accurate against engineering specifications, yet it generated forty-two urgent tickets. Technical accuracy that produces customer confusion is still an operational failure.</dd>
+        <dt class="script-speaker panel">OPERATIONS REPRESENTATIVE</dt>
+        <dd class="script-line">So an unreadable accurate document floods support queues, while a broken command cuts station power.</dd>
+        <dt class="script-speaker panel">DOCUMENTATION REPRESENTATIVE</dt>
+        <dd class="script-line">And an automated scanner with equal weighting treats both the same as a missing heading comma.</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">The Tribunal assumed subject-matter expertise introduces bias. It failed to model that subject-matter expertise also introduces understanding.</dd>
+    </dl>
+</div>
+
+            <div class="finding-card">
+    <div class="finding-header">
+        <span class="finding-title"><span class="finding-id">T-006</span> &middot; Systematic Evidence Exclusion</span>
+        <span class="finding-badge badge-critical">CRITICAL</span>
+    </div>
+    <div class="finding-content">
+        <p>The Tribunal systematically excludes sources capable of explaining the real-world consequences of findings. (Consolidates T-002).</p>
+    </div>
+</div>
+        </li>
+
+
+        <li id="act-11">
+            <h3 class="act-label">Act XI · The Authority Problem</h3>
+            <p>The Tribunal struggled to determine who possessed the authority to evaluate the evaluators. Proposals were offered and rejected in sequence.</p>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: The Authority Problem">
+    <p class="stage-direction"><span class="bdd-sr-only">Stage direction: </span>[Metricius sits quietly for a long moment. He slowly sets his spectacles on the judicial bench, looking down at the worn gavel.]</p>
+    <dl class="script-dialogue">
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">For forty years on this bench, I believed that adherence to the formula protected us from error. In truth, it protected us from responsibility. I was not exercising judgment. I was taking shelter behind an unassailable number.</dd>
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">Tell me, Lieutenant: Who approved Rule 11?</dd>
+        <dt class="script-speaker szevick">LIEUTENANT SZEVICK</dt>
+        <dd class="script-line">We&#x27;ve encountered this problem before. During the Deep Space 47 archive investigation: every record had an owner. Every process had a custodian. Every rule had a responsible authority. And yet nobody remembered why any of it existed. Governance records are useful, Your Honor, but eventually someone must also preserve intent.</dd>
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">Independent review does not require an infallible ultimate authority sitting above all evaluators. It requires reviewers who are independent of the decision being examined, whose reasoning is visible, and whose conclusions can themselves be challenged.</dd>
+    </dl>
+</div>
+        </li>
+
+
+        <li id="act-12">
+            <h3 class="act-label">Act XII · Emergency Session &amp; Resolution</h3>
+            <p>Three weeks later, the Tribunal convened an Emergency Session. Tribunal Finding T-002 had been consolidated into T-006. Finding T-003 was resolved by formally vacating Rule 11's outcome exclusion clause, making mission success legally admissible evidence.</p>
+
+            <div class="court-display">
+    <div class="display-title">THE FIVE PILLARS OF LEGITIMATE GOVERNANCE</div>
+    <div class="display-body">
+        <div class="display-stat"><span class="stat-label">Evidence</span><span class="stat-value stat-ok">Reviewed</span></div>
+        <div class="display-stat"><span class="stat-label">Findings</span><span class="stat-value stat-ok">Challengeable</span></div>
+        <div class="display-stat"><span class="stat-label">Reasoning</span><span class="stat-value stat-ok">Visible</span></div>
+        <div class="display-stat"><span class="stat-label">Decisions</span><span class="stat-value stat-ok">Traceable</span></div>
+        <div class="display-stat"><span class="stat-label">Corrective Actions</span><span class="stat-value stat-ok">Verifiable</span></div>
+    </div>
+</div>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: The Resolution">
+    <dl class="script-dialogue">
+        <dt class="script-speaker sigma9">CHIEF EVALUATOR SIGMA-9</dt>
+        <dd class="script-line">The Tribunal has been searching for an authority capable of certifying that the Tribunal is correct. Such an authority is neither necessary nor sufficient. A system is legitimate when error is detectable, correction is possible, and decisions remain accountable.</dd>
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">For centuries, the Tribunal believed that authority created legitimacy. It now appears authority must be justified by legitimacy.</dd>
+    </dl>
+</div>
+
+            <p>Chief Justice Metricius turned toward the holographic displays and issued the final ruling.</p>
+
+            <div class="court-display">
+    <div class="display-title">FINAL TRIBUNAL STATUS UPDATE</div>
+    <div class="display-body">
+        <div class="display-stat"><span class="stat-label">USS CLARITY STATUS</span><span class="stat-value stat-ok">OPERATIONAL // REMEDIATION COMMITTED</span></div>
+        <div class="display-stat"><span class="stat-label">TRIBUNAL GOVERNANCE STATUS</span><span class="stat-value stat-ok">IMPROVING</span></div>
+        <div class="display-stat"><span class="stat-label">COMPOSITE COMPLIANCE SCORE</span><span class="stat-value stat-warn">VACATED BY ORDER</span></div>
+    </div>
+</div>
+
+            <p>The Tribunal did not declare itself compliant. Doing so would simply recreate the original fallacy of self-certification. Instead, its status was updated to <strong>IMPROVING</strong>—a formal, permanent commitment to open review, challengeable findings, and traceable remediation.</p>
+
+            <p>Three auditors fainted. A statistician quietly requested medical leave.</p>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Final Verdict">
+    <dl class="script-dialogue">
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">As for the USS Clarity: The mission succeeded. Documented findings remain. Material findings shall be remediated according to consequence and operational risk. Other findings shall be scheduled as resources permit. The original prioritization is vacated. The USS Clarity is authorized to continue operations under these remediation commitments.</dd>
+        <dt class="script-speaker bob">CAPTAIN BOB</dt>
+        <dd class="script-line">Thank you, Your Honor.</dd>
+    </dl>
+</div>
+
+            <p>Captain Bob had won without proving the findings were imaginary. The findings existed. The mission succeeded. Both statements had turned out to be true at the same time.</p>
+
+            <p>Months later, Sigma-9 participated in the first Independent Governance Review. The agenda opened with a proposed <em>Governance Effectiveness Score of 93.7%</em>. Sigma-9 studied the number, then opened a finding:</p>
+
+            <div class="finding-card">
+    <div class="finding-header">
+        <span class="finding-title"><span class="finding-id">E-001</span> &middot; Score Origin Unsubstantiated</span>
+        <span class="finding-badge badge-pending">PENDING</span>
+    </div>
+    <div class="finding-content">
+        <p>How was this score determined? The score was suspended pending review.</p>
+    </div>
+</div>
+
+            <p>Somewhere in the corner of the hearing chamber, a chrome appliance popped up two slices of golden toast.</p>
+
+            <div class="script-box" role="group" aria-label="Screenplay excerpt: Epilogue">
+    <dl class="script-dialogue">
+        <dt class="script-speaker toaster">TALKIE TOASTER</dt>
+        <dd class="script-line">Would anyone like a nice piece of context?</dd>
+        <dt class="script-speaker metricius">CHIEF JUSTICE METRICIUS</dt>
+        <dd class="script-line">Yes.</dd>
+        <dt class="script-speaker clerk">TRIBUNAL CLERK</dt>
+        <dd class="script-line">The request is approved without objection.</dd>
+    </dl>
+</div>
+        </li>
+
+
+    </ol>
+</main>
+
+<footer class="bdd-footer">
+    <p><em>Star Trek: USS Clarity vs. The AI Evaluators</em> is a courtroom satire in the Storage Information Development chronicles. Detection establishes what may be wrong. Context establishes what it means. Judgment determines what should happen next.</p>
+    <p>Written by <a href="about.html">Viktoria Muirhead</a> · All Rights Reserved across the Known Systems of the Federation.</p>
+    <nav class="bdd-footer__nav" aria-label="Footer">
+        <ul class="bdd-footer__list">
+            <li><a href="index.html">The Rise of the Benevolent Documentation Dictator</a></li>
+            <li><a href="monster-in-data-center.html">Master Bob and the Monster in the Data Center</a></li>
+            <li><a href="festival-of-validation.html">Master Bob and the Festival of Validation</a></li>
+            <li><a href="star-trek-lost-repository.html">Star Trek: Master Bob and the Lost Repository</a></li>
+            <li><a href="star-trek-missing-pipelines.html">Star Trek: The Adventure of the Missing Pipelines</a></li>
+            <li><a href="star-trek-forest-influence.html">Star Trek: The Forest of Measurable Influence</a></li>
+            <li><a href="star-trek-ai-evaluators.html" aria-current="page">Star Trek: USS Clarity vs. The AI Evaluators</a></li>
+            <li><a href="about.html#accessibility-charter">Accessibility Charter</a></li>
+        </ul>
+    </nav>
+</footer>
+</div>
+
+<script src="assets/js/bdd-accessibility.js" defer></script>
+<script src="assets/js/bdd-components.js" defer></script>
+</body>
+</html>

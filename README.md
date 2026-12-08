@@ -67,6 +67,20 @@ A planetary survey on the USS Clarity. Starfleet orders the crew to locate measu
 - **Admiral Gu** — Scheduled early announcer (*"The announcement was already scheduled."*).
 - **Admiral Al G'Tiem** — Non-blocking approver (*"We do not believe this needs to be a blocker to the next reporting cycle."*).
 
+### 7. ⚖️ [Star Trek: USS Clarity vs. The AI Evaluators](star-trek-ai-evaluators.html) (Sci-Fi Courtroom Satire)
+A courtroom drama in the Tribunal of Quantitative Compliance. When an automated evaluation system rejects a successful mission over 7,441 discrepancies, Captain Bob and Lieutenant SzeVick put the evaluators themselves on trial.
+- **Captain Bob** — Lead defense advocate (*"The Tribunal has confused the existence of a discrepancy with the significance of a discrepancy."*).
+- **Lieutenant SzeVick** — Operations Officer & architect of the Materiality Test (*"Unnecessary consistency is not a quality objective."*).
+- **Chief Justice Metricius** — Presiding Judge (*"For centuries, the Tribunal believed that authority created legitimacy. It now appears legitimacy creates authority."*).
+- **Chief Evaluator Sigma-9** — Automated Prosecutor (*"A measurement may support judgment. It cannot eliminate judgment."*).
+- **Commander Meridian Vale** — Chief Science Officer (*"The measurements were accurate. The conclusion was ridiculous."*).
+- **Lt. Commander Yun** — Chief Knowledge Architect (*"What will the customer believe this means?"*).
+- **Lt. Commander Daxara Fluffari** — Joined Archivist (*"A database remembers facts. A lifetime remembers context."*).
+- **Chief Engineer Git** — Chief Engineer (*"The quantum relay works. We built it."*).
+- **Admiral Al G'Tiem** — Fleet Admiral & Non-blocking approver (*"I understand there's a risk, but it need not be a blocker."*).
+- **Admiral Gu** — Director of Exploration Communications (*"The victory announcement was already in staging."*).
+- **Talkie Toaster** — Ambient Context Provider (*"Would anyone like a nice piece of context?"*).
+
 ---
 
 ## ✍️ About the Author
